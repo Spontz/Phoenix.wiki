@@ -25,6 +25,3 @@
 * Decrease camera FOV: A (only works with "camera1" bar)
 * Roll camera up: W (only works with "camera1" bar)
 * Roll camera dwon: S (only works with "camera1" bar)
-
-## Spline keys
-* Key number 0 to 9: 0 to 9
