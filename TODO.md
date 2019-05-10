@@ -1,5 +1,6 @@
 ### Sections
 * test glshshaderbind
+* objectShader: create variables for projection (variable = projPerspective), view (variable = viewCamera) and model (variable = identity), well, model is not needed because is calculated automatically... right?
 ### Sound
 * BASS: implement sound_channels()
 * BASS: Implement spectrum analyzer (beat detection)
