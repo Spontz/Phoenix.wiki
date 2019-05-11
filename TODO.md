@@ -10,6 +10,7 @@
 * Review Viewport functionality
 * Check glDeleteTextures of FBO destructor... needed?
 ### Kernel
+* load() section should return boolean to check if it has been properly loaded
 * Implement mouse events (or is already done¿?)
 * fbo and texture binding... should we control in the manager if the binding is needed?
 ### Features
@@ -17,3 +18,5 @@
 * Implement FBO debugging: https://learnopengl.com/In-Practice/Debugging
 * Implement Splines support
 * Implement Camera manager (does it makes sense?)
+### Section: Background
+* fix the section, is too large for just drawing a rectangle: Check the renderFBO as an example
