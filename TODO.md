@@ -1,5 +1,4 @@
 ### Sections
-* test glshshaderbind
 * objectShader: create variables for projection (variable = projPerspective), view (variable = viewCamera) and model (variable = identity), well, model is not needed because is calculated automatically... right?
 ### Sound
 * BASS: implement sound_channels()
@@ -10,7 +9,6 @@
 * Review Viewport functionality
 * Check glDeleteTextures of FBO destructor... needed?
 ### Kernel
-* load() section should return boolean to check if it has been properly loaded
 * Implement mouse events (or is already done¿?)
 * fbo and texture binding... should we control in the manager if the binding is needed?
 ### Features
@@ -20,3 +18,8 @@
 * Implement Camera manager (does it makes sense?)
 ### Section: Background
 * fix the section, is too large for just drawing a rectangle: Check the renderFBO as an example
+
+***
+Done:
+### Kernel
+* load() section should return boolean to check if it has been properly loaded
