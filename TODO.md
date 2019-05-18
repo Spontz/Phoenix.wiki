@@ -12,7 +12,6 @@
 * Implement mouse events (or is already done¿?)
 * fbo and texture binding... should we control in the manager if the binding is needed?
 ### Features
-* Implement networking
 * Implement FBO debugging: https://learnopengl.com/In-Practice/Debugging
 * Implement Splines support
 * Implement Camera manager (does it makes sense?)
@@ -23,3 +22,5 @@ Done:
 * load() returns a boolean to check if it has been properly loaded
 ### Section: Background
 * section optimized
+### Features
+* Implement networking
