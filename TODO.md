@@ -6,7 +6,6 @@
 * Check if BASSDRV->update(); is really needed
 ### GL Driver
 * Implement screenshot fucntionality: GLDRV->screenshot();
-* Review Viewport functionality
 * Check glDeleteTextures of FBO destructor... needed?
 ### Kernel
 * Implement mouse events (or is already done¿?)
@@ -17,6 +16,8 @@
 
 ***
 Done:
+### GL Driver
+* Review Viewport functionality: Not needed to add support to multiple viewports... use FBO's!
 ### Kernel
 * load() returns a boolean to check if it has been properly loaded
 ### Section: Background
