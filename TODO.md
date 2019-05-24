@@ -1,5 +1,3 @@
-### Sections
-* objectShader: create variables for projection (variable = projPerspective), view (variable = viewCamera) and model (variable = identity), well, model is not needed because is calculated automatically... right?
 ### Sound
 * BASS: implement sound_channels()
 * BASS: Implement spectrum analyzer (beat detection)
@@ -20,8 +18,11 @@ Done:
 * Review Viewport functionality: Not needed to add support to multiple viewports... use FBO's!
 ### Kernel
 * load() returns a boolean to check if it has been properly loaded
-### Section: Background
-* section optimized
+### Sections
+* background: section optimized
+* objectShader: section optimized, added shader variables with Expr.Variables support!
+Not needed: create variables for projection (variable = projPerspective), view (variable = viewCamera) and model (variable = identity). Variables are inside the section and are calculated automatically.
+
 ### Features
 * Implement networking
 * Implement FBO debugging: Now pressing "F" shows the FBO contents
