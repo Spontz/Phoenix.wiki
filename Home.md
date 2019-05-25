@@ -22,7 +22,3 @@
 * Move camera right: RIGHT
 * Change Camera Speed: RIGHT ALT
 * Reset camera position: R
-* Increase camera FOV: Q (only works with "camera1" bar)
-* Decrease camera FOV: A (only works with "camera1" bar)
-* Roll camera up: W (only works with "camera1" bar)
-* Roll camera dwon: S (only works with "camera1" bar)
