@@ -1,7 +1,3 @@
-### Sound
-* BASS: implement sound_channels()
-* BASS: Implement spectrum analyzer (beat detection)
-* Check if BASSDRV->update(); is really needed
 ### GL Driver
 * Implement screenshot fucntionality: GLDRV->screenshot();
 * Check glDeleteTextures of FBO destructor... needed?
@@ -22,6 +18,10 @@ Done:
 * background: section optimized
 * objectShader: section optimized, added shader variables with Expr.Variables support!
 Not needed: create variables for projection (variable = projPerspective), view (variable = viewCamera) and model (variable = identity). Variables are inside the section and are calculated automatically.
+### Sound
+* BASS: implement sound_channels(): Not implemented, not really required
+* BASS: Implement spectrum analyzer (beat detection): Not implemented, not really required
+* Check if BASSDRV->update(); is really needed? --> Is not needed at all
 
 ### Features
 * Implement networking
