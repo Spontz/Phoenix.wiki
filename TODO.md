@@ -7,6 +7,8 @@
 ### Features
 * Implement Splines support
 * Implement Camera manager (does it makes sense?)
+### Integration with Editor
+* SectionManager::setSectionsStartTime accepts sections to be supplied by coma "," but as far as I have seen, the editor always send the sections one by one... we must check with Ivan how the sections are being sent by the editor, because some code could be potentially removed
 
 ***
 Done:
