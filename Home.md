@@ -20,7 +20,7 @@
 * Move camera backwards: DOWN
 * Move camera left: LEFT
 * Move camera right: RIGHT
-* Boost Camera: RIGHT SHIFT
+* Change Camera Speed: RIGHT ALT
 * Reset camera position: R
 * Increase camera FOV: Q (only works with "camera1" bar)
 * Decrease camera FOV: A (only works with "camera1" bar)
