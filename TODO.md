@@ -24,7 +24,7 @@ Not needed: create variables for projection (variable = projPerspective), view (
 * BASS: implement sound_channels(): Not implemented, not really required
 * BASS: Implement spectrum analyzer (beat detection): Not implemented, not really required
 * Check if BASSDRV->update(); is really needed? --> Is not needed at all
-
 ### Features
 * Implement networking
 * Implement FBO debugging: Now pressing "F" shows the FBO contents
+* Spline files support
