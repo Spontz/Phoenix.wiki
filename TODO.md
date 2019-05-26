@@ -5,8 +5,7 @@
 * Implement mouse events (or is already done¿?)
 * fbo and texture binding... should we control in the manager if the binding is needed?
 ### Features
-* Implement Splines support
-* Implement Camera manager (does it makes sense?)
+* Section for drawing splines
 ### Integration with Editor
 * SectionManager::setSectionsStartTime accepts sections to be supplied by coma "," but as far as I have seen, the editor always send the sections one by one... we must check with Ivan how the sections are being sent by the editor, because some code could be potentially removed
 
@@ -27,4 +26,5 @@ Not needed: create variables for projection (variable = projPerspective), view (
 ### Features
 * Implement networking
 * Implement FBO debugging: Now pressing "F" shows the FBO contents
-* Spline files support
+* Implement Splines support
+* Implement Camera manager: Not done, it does not make any sense
