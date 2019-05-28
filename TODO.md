@@ -9,6 +9,7 @@
 * skinnedMesh: Support for Tangent and BitTangent vectors
 * skinnedMesh: Fix Normal calculation
 * skinnedMesh: Integrate with Mesh
+* skinnedMesh: Improve performance
 ### Features
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
 ### Integration with Editor
