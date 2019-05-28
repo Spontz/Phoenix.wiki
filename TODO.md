@@ -5,6 +5,7 @@
 * Implement mouse events (or is already done¿?)
 * fbo and texture binding... should we control in the manager if the binding is needed?
 * Add light support to mesh/skinnedmesh/model classes
+* skinnedMesh: fix global coordinates issue
 * skinnedMesh: add Texture Support
 * skinnedMesh: Support for Tangent and BitTangent vectors
 * skinnedMesh: Fix Normal calculation
