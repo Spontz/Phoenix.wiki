@@ -1,4 +1,4 @@
-# Engine Usage keys:
+# Engine Usage keys
 ## Control keys
 * Exit Demo : ESC
 * Take Screenshot: PRINTSCREEN --> Not implemented yet
