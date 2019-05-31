@@ -35,6 +35,7 @@ Or, if using shaders, like this:
 Please note that no spaces should be placed into a formula, even between the variables.
 For shaders, the variables that are sent to the shader are named: `v1`,`v2`,`v3` and `v4`
 The other variables that are "built in", and can be used anytime are:
+
 * t: Time of the section in seconds
 * tend: Section time end
 * tdemo: Time of the demo in seconds
