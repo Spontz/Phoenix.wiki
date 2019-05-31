@@ -3,9 +3,10 @@
 * Check glDeleteTextures of FBO destructor... needed?
 ### Kernel
 * Add support for lighting:
-** Add a Light class like the one we have for the camera
-** Implement a section for modifying the light position and color
-** Add variables in the math library, so any shader can use that light
+1.  Add a Light class like the one we have for the camera
+2. Implement a section for modifying the light position and color
+3. Enable a flag in the seciton for drawing the light position, so we can see where it is
+4. Add variables in the math library, so any shader can use that light
 * Implement mouse events (or is already done¿?)
 * fbo and texture binding... should we control in the manager if the binding is needed?
 * Add light support to mesh/skinnedmesh/model classes
