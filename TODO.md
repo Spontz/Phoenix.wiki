@@ -2,7 +2,10 @@
 * Implement screenshot fucntionality: GLDRV->screenshot();
 * Check glDeleteTextures of FBO destructor... needed?
 ### Kernel
-* Add support for lighting (add variables in the math library and implement a section for modifying the light position and color)
+* Add support for lighting:
+** Add a Light class like the one we have for the camera
+** Implement a section for modifying the light position and color
+** Add variables in the math library, so any shader can use that light
 * Implement mouse events (or is already done¿?)
 * fbo and texture binding... should we control in the manager if the binding is needed?
 * Add light support to mesh/skinnedmesh/model classes
