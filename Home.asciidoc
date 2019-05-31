@@ -22,7 +22,7 @@
 * Change Camera Speed: RIGHT ALT
 * Reset camera position: R
 
-# Engine variables (for being used in the formulas)
+# Engine formulas and variables
 ## Formulas
 The formulas that can be used in the engine, can be like this:
 `string tx:=0; ty:=-1.75; tz:=0;`
