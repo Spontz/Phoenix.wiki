@@ -25,12 +25,15 @@
 # Engine variables (for being used in the formulas)
 The formulas that can be used in the engine, can be like this:
 `string tx:=0; ty:=-1.75; tz:=0;`
+
 Or, if using shaders, like this:
+
 `string float scale v1:=1+0.25*beat;`
+
 `string vec3 color v1:=1.0;v2:=1+5.0*beat;v3:=1.0;`
 
 Please note that no spaces should be placed into a formula, even between the variables.
-For shaders, the variables that are sent to the shader are named: v1,v2,v3 and v4
+For shaders, the variables that are sent to the shader are named: `v1`,`v2`,`v3` and `v4`
 The other variables that are "built in", and can be used anytime are:
 t: Time of the section in seconds
 tend: Section time end
