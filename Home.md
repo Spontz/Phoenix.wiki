@@ -94,6 +94,7 @@ This will send a float variable named `scale` with a variable value, depending o
 This will send a texture placed in `/pool/textures/my_texture.jpg` to the variable named `texture_1`, the `0` is required because it indicates the texture unit to use.
 
 `uniform sampler2D texture_1 0 /pool/textures/my_texture.jpg`
+
 `uniform sampler2D texture_2 1 /pool/textures/my_texture_2.jpg`
 
 In this case we will send 2 textures, one in texture unit 0 and the other one in the texture unit 1.
