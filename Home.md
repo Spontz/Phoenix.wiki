@@ -81,7 +81,7 @@ Fbo data:
 ## Writing formulas for shaders
 If you want to pass some variables to a shader, you can do it like this:
 
-`uniform vec3 fill_color v1:=1.0;v2:=0;v3:=0;`
+`uniform vec3 fill_color v1:=1;v2:=0;v3:=0;`
 
 This will send a variable named `fill_color` with the value of (1,0,0) (red).
 
