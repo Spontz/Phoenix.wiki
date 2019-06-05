@@ -69,11 +69,29 @@ Camera data:
 
 Viewport data:
 
-* vpWidth: Viewport width of the window
-* vpHeight: Viewport height of the window
+* vpWidth: Viewport width of the window (in pixels)
+* vpHeight: Viewport height of the window (in pixels)
 * aspectRatio: aspectRatio of the window
 
 Fbo data:
 
-* fboXWidth: Width of the fbo X (x goes from 0 to 24)
-* fboXHeight: Height of the fbo X (x goes from 0 to 24)
+* fboXWidth: Width in pixels of the fbo X ('X' goes from 0 to 24)
+* fboXHeight: Height in pixels of the fbo X ('X' goes from 0 to 24)
+
+## Writing formulas for shaders
+If you want to pass some variables to a shader, you can do it like this:
+
+`uniform vec3 fill_color v1:=1.0;v2:=0;v3:=0;` --> This will send a variable named 'fill_color' with the value of (1,0,0) (red)
+
+`uniform float scale v1:=1+0.1*beat;` --> This will send a float variable named 'scale' with a variable value, depending on the `beat` of our demo
+
+`uniform sampler2D texture_1 0 /pool/textures/my_texture.jpg` --> This will send a texture placed in `/pool/textures/my_texture.jpg` to the variable named `texture_1`, the `0` is required because it indicates the texture unit to use
+
+`uniform sampler2D texture_1 0 /pool/textures/my_texture.jpg`
+`uniform sampler2D texture_2 1 /pool/textures/my_texture_2.jpg`
+
+In this case we will send 2 textures, one in texture unit 0 and the other one in the texture unit 1.
+
+`uniform sampler2D texture_1 0 fbo2` --> In this case we are sending to the shader a texture named `texture_1` with the content of the fbo number 2, everything loaded in texture unit 0
+
+So, for `sampler2D` shader variables, the format is: `uniform sampler2D <texture_name> <texture_unit> <texture>
