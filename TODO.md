@@ -22,6 +22,7 @@
 ### Integration with Editor
 * SectionManager::setSectionsStartTime accepts sections to be supplied by coma "," but as far as I have seen, the editor always send the sections one by one... we must check with Ivan how the sections are being sent by the editor, because some code could be potentially removed
 ### Sections
+* Video: Enable support with FFMpeg
 * ObjectAnimShader: Support multiple animations
 * ObjectAnimShader: Support textured models, merge SkinnedMesh class with Mesh class
 ***
