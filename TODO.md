@@ -22,7 +22,6 @@
 ### Integration with Editor
 * SectionManager::setSectionsStartTime accepts sections to be supplied by coma "," but as far as I have seen, the editor always send the sections one by one... we must check with Ivan how the sections are being sent by the editor, because some code could be potentially removed
 ### Sections
-* Video: Enable support with FFMpeg
 * ObjectAnimShader: Support multiple animations
 * ObjectAnimShader: Support textured models, merge SkinnedMesh class with Mesh class
 ***
@@ -32,6 +31,7 @@ Done:
 ### Kernel
 * load() returns a boolean to check if it has been properly loaded
 ### Sections
+* Video: With full FFMPEG support!
 * background: section optimized
 * objectShader: section optimized, added shader variables with Expr.Variables support!
 Not needed: create variables for projection (variable = projPerspective), view (variable = viewCamera) and model (variable = identity). Variables are inside the section and are calculated automatically.
