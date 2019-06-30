@@ -1,5 +1,5 @@
 ### GL Driver
-* Implement screenshot fucntionality: GLDRV->screenshot();
+* Implement screenshot functionality: GLDRV->screenshot();
 * Check glDeleteTextures of FBO destructor... needed?
 ### Kernel
 * Add support for lighting:
