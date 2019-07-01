@@ -79,7 +79,8 @@ Fbo data:
 * fboXHeight: Height in pixels of the fbo X ('X' goes from 0 to 24)
 
 ## Writing formulas for shaders
-If you want to pass some variables to a shader, you can do it like this:
+### Using simple variables (float, vec2, vec3 and vec4)
+If you want to pass some variables to a shader via `float`,`vec2`,`vec3`or `vec4`, the format should be: `uniform float <variable_name> v1:=<value1>;`, or `uniform vec2 <variable_name> v1:=<value1>;v2:=<value2>;`, for example:
 
 `uniform vec3 fill_color v1:=1;v2:=0;v3:=0;`
 
@@ -89,11 +90,11 @@ This will send a variable named `fill_color` with the value of (1,0,0) (red).
 
 This will send a float variable named `scale` with a variable value, depending on the `beat` of our demo.
 
+### Using texture variables (sampler2D)
+In case we want to use a `sampler2D` variable (texture), the format should be: `uniform sampler2D <variable_name> <texture_unit> <texture_filename_path>`, for example:
 `uniform sampler2D texture_1 0 /pool/textures/my_texture.jpg`
 
 This will send a texture placed in `/pool/textures/my_texture.jpg` to the variable named `texture_1`, the `0` is required because it indicates the texture unit to use.
-
-`uniform sampler2D <variable_name> <texture_unit> <texture_filename_path>`
 
 `uniform sampler2D texture_1 0 /pool/textures/my_texture.jpg`
 
