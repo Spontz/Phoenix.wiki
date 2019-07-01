@@ -92,6 +92,7 @@ This will send a float variable named `scale` with a variable value, depending o
 
 ### Using texture variables (sampler2D)
 In case we want to use a `sampler2D` variable (texture), the format should be: `uniform sampler2D <variable_name> <texture_unit> <texture_filename_path>`, for example:
+
 `uniform sampler2D texture_1 0 /pool/textures/my_texture.jpg`
 
 This will send a texture placed in `/pool/textures/my_texture.jpg` to the variable named `texture_1`, the `0` is required because it indicates the texture unit to use.
