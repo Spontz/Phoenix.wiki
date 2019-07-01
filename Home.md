@@ -105,5 +105,3 @@ In this case we will send 2 textures, one in texture unit 0 and the other one in
 `uniform sampler2D texture_1 0 fbo2`
 
 In this case we are sending to the shader a texture named `texture_1` with the content of the `fbo` number 2, everything loaded in texture unit 0.
-
-So, for `sampler2D` shader variables, the format is: `uniform sampler2D <texture_name> <texture_unit> <texture>`
