@@ -57,15 +57,20 @@ The other variables that are "built in", and can be used anytime are:
 
 Camera data:
 
-* cam_pos_x: Position (x) of the camera
-* cam_pos_y: Position (y) of the camera
-* cam_pos_z: Position (z) of the camera
-* cam_up_x: Up vector (x) of the camera
-* cam_up_y: Up vector (y) of the camera
-* cam_up_z: Up vector (z) of the camera
+* cam_pos[X/Y/Z]: Position of the camera (X/Y/Z)
+* cam_up[X/Y/Z]: Up vector of the camera (X/Y/Z)
 * cam_yaw: Yaw of the camera
 * cam_pitch: Pitch of the camera
 * cam_zoom: Zoom value of the camera
+
+Lights data:
+
+N = Light number (form 0 to 3)
+* lightN_pos[X/Y/Z]: Light Position (X/Y/Z)
+* lightN_dir[X/Y/Z]: Light Direction (X/Y/Z)
+* lightN_colAmb[R/G/B]: Light Ambient Color (R/G/B)
+* lightN_colDif[R/G/B]: Light Diffuse Color (R/G/B)
+* lightN_colSpc[R/G/B]: Light Specular Color (R/G/B)
 
 Viewport data:
 
