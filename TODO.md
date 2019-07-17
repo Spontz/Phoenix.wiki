@@ -2,11 +2,6 @@
 * Implement screenshot functionality: GLDRV->screenshot();
 * Check glDeleteTextures of FBO destructor... needed?
 ### Kernel
-* Add support for lighting:
-1. DONE: Add a Light class like the one we have for the camera
-2. DONE: Implement a section for modifying the light position and color
-3. DONE: Add variables in the math library, so any shader can use that light
-4. Enable a flag in the seciton for drawing the light position, so we can see where it is
 * Implement mouse events (or is already done¿?)
 * fbo and texture binding... should we control in the manager if the binding is needed?
 * Add light support to mesh/skinnedmesh/model classes
@@ -30,6 +25,11 @@ Done:
 * Review Viewport functionality: Not needed to add support to multiple viewports... use FBO's!
 ### Kernel
 * load() returns a boolean to check if it has been properly loaded
+* Add support for lighting:
+1. Add a Light class like the one we have for the camera
+2. Implement a section for modifying the light position and color
+3. Add variables in the math library, so any shader can use that light
+4. Enable a flag in the section for drawing the light position, so we can see where it is
 ### Sections
 * Video: With full FFMPEG support!
 * background: section optimized
