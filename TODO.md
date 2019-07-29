@@ -17,6 +17,8 @@
 ### Integration with Editor
 * SectionManager::setSectionsStartTime accepts sections to be supplied by coma "," but as far as I have seen, the editor always send the sections one by one... we must check with Ivan how the sections are being sent by the editor, because some code could be potentially removed
 ### Sections
+* ParticleSystem: Implement variables of the section ParticleMatrix
+* particleMatrix: Use the texture for particles in "pool" folder, and remove from "resources"
 * ObjectAnimShader: Support multiple animations
 * ObjectAnimShader: Support textured models, merge SkinnedMesh class with Mesh class
 ***
