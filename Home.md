@@ -38,10 +38,9 @@ Or, if using formulas in shaders, like this:
 
 ## Considerations when writing formulas:
 
-* No spaces should be placed into a formula, even between the variables.
 * Equal (=) is written like this: `:=`, for example: `uniform float scale v1:=10*beat;`
 * At the end of any formula, we should write a semicolon `;`, for example: `uniform float scale v1:=10*beat;`
-* If you want to write multiple formulas, split them also with semicolon, for example: `uniform float rotation v1:=90*sin(t);v2:=0;v3:=180*cos(t);`
+* If you want to write multiple formulas, split them also with semicolon, for example: `uniform float rotation v1:=90*sin(t); v2:=0; v3:=180*cos(t);`
 * A complete description of the formulas you can make can be found here: https://archive.codeplex.com/?p=fastmathparser
 
 ## Variables
