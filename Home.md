@@ -114,7 +114,7 @@ In this case we are sending to the shader a texture named `texture_1` with the c
 
 ## Writing Shaders
 ### Uniform variables in 'objectShader' Section
-There variables that can be used in the shaders (vertex, fragment and geometry), when are invoked on an "objectShader" section are:
+There variables that can be used in the shaders (vertex, fragment and geometry), when are invoked during an "objectShader" section are:
 * model: model mat4 matrix
 * view: view mat4 matrix
 * projection: projection mat4 matrix
