@@ -23,6 +23,7 @@
 * ParticleSystem: Implement variables of the section ParticleMatrix
 * ParticleSystem: Move the shaders from "resources" to "pool" folder, and specify the shaders in the "particleMatrix" section file, so the particles movement can be defined by editing the shader
 * particleMatrix: Use the texture for particles in "pool" folder, and remove from "resources"
+* ObjectShader: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
 * ObjectAnimShader: Support multiple animations
 * ObjectAnimShader: Support textured models, merge SkinnedMesh class with Mesh class
 ***
