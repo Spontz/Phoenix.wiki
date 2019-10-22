@@ -13,12 +13,13 @@
 * skinnedMesh: Integrate with Mesh
 * skinnedMesh: Improve performance
 ### Features
+* Support uploading shaders, even if has been already loaded (like we do in textures with forceUpload)
+* Support "forceUpload" of textures and shaders in a configuration file
 * In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
 ### Integration with Editor
 * SectionManager::setSectionsStartTime accepts sections to be supplied by coma "," but as far as I have seen, the editor always send the sections one by one... we must check with Ivan how the sections are being sent by the editor, because some code could be potentially removed
 ### Sections
-* Implement efxBlur (based in the 1st pass of efxBloom)
 * ParticleSystem: Implement variables of the section ParticleMatrix
 * ParticleSystem: Move the shaders from "resources" to "pool" folder, and specify the shaders in the "particleMatrix" section file, so the particles movement can be defined by editing the shader
 * particleMatrix: Use the texture for particles in "pool" folder, and remove from "resources"
@@ -36,6 +37,7 @@ Done:
 3. Add variables in the math library, so any shader can use that light
 4. Enable a flag in the section for drawing the light position, so we can see where it is
 ### Sections
+* Implement efxBlur (based in the 1st pass of efxBloom)
 * Video: With full FFMPEG support!
 * background: section optimized
 * objectShader: section optimized, added shader variables with Expr.Variables support!
