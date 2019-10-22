@@ -114,14 +114,14 @@ In this case we are sending to the shader a texture named `texture_1` with the c
 
 ## Writing Shaders
 ### Uniform variables in 'objectShader' Section
-There variables that can be used in the shaders (vertex, fragment and geometry), when are invoked during an "objectShader" section are:
+There variables that can be used in the shaders (vertex, fragment and geometry), when are invoked during an `objectShader` section are:
 * `model`: model mat4 matrix
 * `view`: view mat4 matrix
 * `projection`: projection mat4 matrix
 * `prev_model`: previous frame model mat4 matrix
 * `prev_view`: previous frame view mat4 matrix
 * `prev_projection`: previous frame projection mat4 matrix
-* `lightSpaceMatrix`: it has the mat4 spaceMatrix of the light0 (if you want to update the light0 position, you should use a 'lightSection' section before
+* `lightSpaceMatrix`: it has the mat4 spaceMatrix of the light0 (if you want to update the light0 position, you should use a `lightSection` section before
 * `texture_diffuseN` (N is an incremental number, starting at 1): sampler2D diffuse texture of our model (it it has any defined)
 * `texture_specularN` (N is an incremental number, starting at 1): sampler2D specular texture of our model (it it has any defined)
 * `texture_normalN` (N is an incremental number, starting at 1): sampler2D normal texture of our model (it it has any defined)
