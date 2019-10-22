@@ -13,8 +13,7 @@
 * skinnedMesh: Integrate with Mesh
 * skinnedMesh: Improve performance
 ### Features
-* Support uploading shaders, even if has been already loaded (like we do in textures with forceUpload)
-* Support "forceUpload" of textures and shaders in a configuration file
+* Support "forceLoad" of textures and shaders in a configuration file, or only if it's in "slaveMode"
 * In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
 ### Integration with Editor
@@ -52,3 +51,4 @@ Not needed: create variables for projection (variable = projPerspective), view (
 * Implement FBO debugging: Now pressing "F" shows the FBO contents
 * Implement Splines support
 * Implement Camera manager: Not done, it does not make any sense
+* Support uploading shaders, even if has been already loaded (like we do in textures with forceLoad)
