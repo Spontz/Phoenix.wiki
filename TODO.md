@@ -5,13 +5,9 @@
 ### Kernel
 * Implement mouse events (or is already done¿?)
 * fbo and texture binding... should we control in the manager if the binding is needed?
-* Add light support to mesh/skinnedmesh/model classes
-* skinnedMesh: fix global coordinates issue
-* skinnedMesh: add Texture Support
-* skinnedMesh: Support for Tangent and BitTangent vectors
-* skinnedMesh: Fix Normal calculation
-* skinnedMesh: Integrate with Mesh
-* skinnedMesh: Improve performance
+* rename model class to Scene class
+* Add light support to mesh/model classes
+* skinnedMesh: delete this class + delete "objectAnimShader"
 ### Features
 * Support "forceLoad" of textures and shaders in a configuration file, or only if it's in "slaveMode"
 * In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
@@ -22,9 +18,7 @@
 * ParticleSystem: Implement variables of the section ParticleMatrix
 * ParticleSystem: Move the shaders from "resources" to "pool" folder, and specify the shaders in the "particleMatrix" section file, so the particles movement can be defined by editing the shader
 * particleMatrix: Use the texture for particles in "pool" folder, and remove from "resources"
-* ObjectShader: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
-* ObjectAnimShader: Support multiple animations
-* ObjectAnimShader: Support textured models, merge SkinnedMesh class with Mesh class
+* drawScene: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
 ***
 Done:
 ### GL Driver
@@ -42,6 +36,8 @@ Done:
 * background: section optimized
 * objectShader: section optimized, added shader variables with Expr.Variables support!
 Not needed: create variables for projection (variable = projPerspective), view (variable = viewCamera) and model (variable = identity). Variables are inside the section and are calculated automatically.
+* drawScene: Support multiple animations
+* ObjectAnimShader: Support textured models, merge SkinnedMesh class with Mesh class --> Merged in drawScene section
 ### Sound
 * BASS: implement sound_channels(): Not implemented, not really required
 * BASS: Implement spectrum analyzer (beat detection): Not implemented, not really required
