@@ -8,6 +8,8 @@
 * rename model class to Scene class
 * Add light support to mesh/model classes
 * skinnedMesh: delete this class + delete "objectAnimShader"
+* Create a Bone class and remove all bone calculations from "Model" class
+* Rename Model class to Scene
 ### Features
 * Support "forceLoad" of textures and shaders in a configuration file, or only if it's in "slaveMode"
 * In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
