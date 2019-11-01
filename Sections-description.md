@@ -1,6 +1,7 @@
 # DrawScene
 Draws a scene :)
-Parameters that are sent automatically to the shader:
+
+The parameters that are sent automatically to the shader are:
 * `mat4 projection`: Projection matrix
 * `mat4 view`: View matrix
 * `mat4 model`: Model matrix
