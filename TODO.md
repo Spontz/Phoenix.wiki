@@ -7,7 +7,7 @@
 * fbo and texture binding... should we control in the manager if the binding is needed?
 * rename model class to Scene class
 * Add light support to mesh/model classes
-* skinnedMesh: delete this class + delete "objectAnimShader"
+* skinnedMesh: delete this class
 * Create a Bone class and remove all bone calculations from "Model" class
 * Rename Model class to Scene
 ### Features
@@ -21,6 +21,8 @@
 * ParticleSystem: Move the shaders from "resources" to "pool" folder, and specify the shaders in the "particleMatrix" section file, so the particles movement can be defined by editing the shader
 * particleMatrix: Use the texture for particles in "pool" folder, and remove from "resources"
 * drawScene: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
+* objectShader --> delete
+* objectAnimShader --> delete
 ***
 Done:
 ### GL Driver
