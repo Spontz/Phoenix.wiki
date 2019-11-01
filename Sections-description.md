@@ -35,11 +35,11 @@ So, if you want to send to the shader another texture, you should do it in tex u
 How to know the number of texture units needed by a 3d model? Look into the log file, for example:
 
     Info  [35.4094] Loading mesh: Body
-> Info  [35.4096]   The mesh has 1 diffuseMaps
-> Info  [35.4096]   The mesh has 0 specularMaps
-> Info  [35.4097]   The mesh has 1 ambientMaps
-> Info  [35.4097]   The mesh has 1 heightMaps
-> Info  [35.4097]   The mesh has 0 normalMaps
-> Info  [35.4097]   The mesh has 0 unknownMaps
+    Info  [35.4096]   The mesh has 1 diffuseMaps
+    Info  [35.4096]   The mesh has 0 specularMaps
+    Info  [35.4097]   The mesh has 1 ambientMaps
+    Info  [35.4097]   The mesh has 1 heightMaps
+    Info  [35.4097]   The mesh has 0 normalMaps
+    Info  [35.4097]   The mesh has 0 unknownMaps
 
 This means that has 3 texture units (0, 1 and 2), already reserved for the model
