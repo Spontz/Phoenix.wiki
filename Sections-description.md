@@ -20,8 +20,10 @@ The parameters that are sent automatically to the shader are:
 * `sampler2D texture_unknownX`: Unknown texture (X is a number that goes from 1 to N)
 
 You can also send variables and samplers amnually by using the "SHADER VARIABLE" section, as described [here](https://github.com/Spontz/Phoenix/wiki#using-texture-variables-sampler2d), but with one consideration: if you are describing a `sampler2D` for example a shadowMap and you want to link it to a texture unit `2` and loading the input from the FBO 1, you will do something like this:
+
 `uniform sampler2D shadowMap 2 fbo1` --> This will map the `shadowMap` variable of the shader to the fbo1, through Texture Unit number 2
-This can work or not, depending on the number of texture units that the 3d model has, for example, if the 3d model has a diffuse texture, a normal texture and a specular texture, this means that the first 3 texture units are already loaded:
+
+This can work... or not, depending on the number of texture units that the 3d model has, for example, if the 3d model has a diffuse texture, a normal texture and a specular texture, this means that the first 3 texture units are already loaded:
 * diffuse texture will be stored in tex unit 0
 * normal texture will be stored in tex unit 1
 * specular texture will be stored in tex unit 2
@@ -30,6 +32,7 @@ So, if you want to send to the shader another texture, you should do it in tex u
 `uniform sampler2D shadowMap 3 fbo1`
 
 How to know the number of texture units needed by a 3d model? Look into the log file, for example:
+
 `Info  [35.4094] Loading mesh: Body`
 `Info  [35.4096]   The mesh has 1 diffuseMaps`
 `Info  [35.4096]   The mesh has 0 specularMaps`
@@ -37,4 +40,5 @@ How to know the number of texture units needed by a 3d model? Look into the log 
 `Info  [35.4097]   The mesh has 1 heightMaps`
 `Info  [35.4097]   The mesh has 0 normalMaps`
 `Info  [35.4097]   The mesh has 0 unknownMaps`
+
 This means that has 3 texture units (0, 1 and 2), already reserved for the model
