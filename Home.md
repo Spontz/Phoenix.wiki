@@ -3,9 +3,9 @@
 * Exit Demo : ESC
 * Take Screenshot: PRINTSCREEN -> Not implemented yet
 * Show time on log file: ENTER
-* Show sections that are being drawn, and some information: O (only works if the engine is in debug mode)
 * Show time on screen: T (only works if the engine is in debug mode)
-* Show FPS's on screen: U (only works if the engine is in debug mode)
+* Show FPS's on screen: Y (only works if the engine is in debug mode)
+* Show sections that are being drawn, and some information: U (only works if the engine is in debug mode)
 * Show FBO's content on screen: F (only works if the engine is in debug mode)
 * Change FBO's Attachment content on screen: G (only works if the engine is in debug mode)
 
