@@ -7,9 +7,7 @@
 * fbo and texture binding... should we control in the manager if the binding is needed?
 * rename model class to Scene class
 * Add light support to mesh/model classes
-* skinnedMesh: delete this class
 * Create a Bone class and remove all bone calculations from "Model" class
-* Rename Model class to Scene
 ### Features
 * Support "forceLoad" of textures and shaders in a configuration file, or only if it's in "slaveMode"
 * In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
@@ -21,8 +19,6 @@
 * ParticleSystem: Move the shaders from "resources" to "pool" folder, and specify the shaders in the "particleMatrix" section file, so the particles movement can be defined by editing the shader
 * particleMatrix: Use the texture for particles in "pool" folder, and remove from "resources"
 * drawScene: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
-* objectShader --> delete
-* objectAnimShader --> delete
 ***
 Done:
 ### GL Driver
@@ -34,6 +30,7 @@ Done:
 2. Implement a section for modifying the light position and color
 3. Add variables in the math library, so any shader can use that light
 4. Enable a flag in the section for drawing the light position, so we can see where it is
+* skinnedMesh: delete this class
 ### Sections
 * Implement efxBlur (based in the 1st pass of efxBloom)
 * Video: With full FFMPEG support!
@@ -42,6 +39,8 @@ Done:
 Not needed: create variables for projection (variable = projPerspective), view (variable = viewCamera) and model (variable = identity). Variables are inside the section and are calculated automatically.
 * drawScene: Support multiple animations
 * ObjectAnimShader: Support textured models, merge SkinnedMesh class with Mesh class --> Merged in drawScene section
+* objectShader --> delete
+* objectAnimShader --> delete
 ### Sound
 * BASS: implement sound_channels(): Not implemented, not really required
 * BASS: Implement spectrum analyzer (beat detection): Not implemented, not really required
