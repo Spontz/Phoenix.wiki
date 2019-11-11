@@ -66,7 +66,7 @@ Camera data:
 
 Lights data:
 
-N = Light number (form 0 to 3)
+N = Light number (from 0 to 3)
 * lightN_pos[X/Y/Z]: Light Position (X/Y/Z)
 * lightN_dir[X/Y/Z]: Light Direction (X/Y/Z)
 * lightN_colAmb[R/G/B]: Light Ambient Color (R/G/B)
