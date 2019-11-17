@@ -116,3 +116,30 @@ sVShaderPath /resources/shaders/sections/efxBloom_bloom.frag
 uniform float bloom v1:=1.0;
 uniform float exposure v1:=0.2;
 ```
+
+# efxBlur
+Draws a Blur effect on the specified FBO.
+
+The shader has the following variables:
+* `uniform sampler2D image`: The image to blur
+* `uniform bool horizontal`: Variable that indicates if we want to to horizontal or vertical blur
+* `uniform float weight[5]`: heights to apply (in fact, this values are hardcoded in the shader, and does not need to be changed)
+
+An example of this section could be:
+```
+; Clear the screen buffer before restoring? (1=yes, 0=no)
+fClearScreenBuffer 1
+
+; Clear the depth buffer after restoring? (1=yes, 0=no)
+fClearDepthBuffer 1
+
+; Fbo unit to apply the effect
+fFboUnit 4
+
+; Blur amount (10 recommended) - It has performance impacts
+string BlurAmount:=10;
+
+; Blur shader files
+sVShaderPath /resources/shaders/sections/efxBlur.vert
+sVShaderPath /resources/shaders/sections/efxBlur.frag
+```
