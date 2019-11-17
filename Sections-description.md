@@ -74,12 +74,12 @@ Draws a Bloom effect. In order to work properly we must render our scene to an F
 
 Internally, this section uses 2 different shaders: first we apply a Blur effect to the attachment 1 (the 'brights' scene), and then uses a second shader to combine this blurred image to the original scene (which is stored in attachment 0).
 
-The **first shader (Blur)** has the following variables:
+The **first shader (Blur)** sends automatically to the shader the following parameters:
 * `uniform sampler2D image`: The image to blur
 * `uniform bool horizontal`: Variable that indicates if we want to to horizontal or vertical blur
 * `uniform float weight[5]`: heights to apply (in fact, this values are hardcoded in the shader, and does not need to be changed)
 
-The **second shader (Bloom)** has the following variables:
+The **second shader (Bloom)** sends automatically to the shader the following parameters:
 
 * `uniform sampler2D scene`: The scene image to bloom
 * `uniform sampler2D bloomBlur`: The image containing the 'brights' already blurred (from the previous shader)
@@ -120,7 +120,7 @@ uniform float exposure v1:=0.2;
 # efxBlur
 Draws a Blur effect on the specified FBO.
 
-The shader has the following variables:
+The parameters that are sent automatically to the shader are:
 * `uniform sampler2D image`: The image to blur
 * `uniform bool horizontal`: Variable that indicates if we want to to horizontal or vertical blur
 * `uniform float weight[5]`: heights to apply (in fact, this values are hardcoded in the shader, and does not need to be changed)
@@ -147,7 +147,7 @@ sVShaderPath /resources/shaders/sections/efxBlur.frag
 # efxFader
 Fades between 2 colors (in float RGBA format).
 
-The shader has the following variables:
+The parameters that are sent automatically to the shader are:
 * `uniform float blend`: float form 0.0 to 1.0 that indicates the level of blending (0 means that the Origin color is drawn, and 1.0 means that the Destiny color is drawn)
 * `uniform vec4 ColorOrigin`: Variable with the Origin color (RGBA format, form 0.0 to 1.0 each variable)
 * `uniform vec4 ColorDestiny`: Variable with the Destiny color (RGBA format, form 0.0 to 1.0 each variable)
