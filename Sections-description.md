@@ -2,31 +2,31 @@
 Draws a 2D image on screen
 
 The parameters that are sent automatically to the shader are:
-* `mat4 projection`: Projection matrix
-* `mat4 view`: View matrix
-* `mat4 model`: Model matrix
-* `sampler2D screenTexture`: texture of our image that want to render
+* `uniform mat4 projection`: Projection matrix
+* `uniform mat4 view`: View matrix
+* `uniform mat4 model`: Model matrix
+* `uniform sampler2D screenTexture`: texture of our image that want to render
 
 # DrawScene
 Draws a 3D scene :)
 
 The parameters that are sent automatically to the shader are:
-* `mat4 projection`: Projection matrix
-* `mat4 view`: View matrix
-* `mat4 model`: Model matrix
-* `mat4 prev_projection`: Frame -1 (previous) Projection matrix. Required by MotionBlur shader
-* `mat4 prev_view`: Frame -1 (previous) View matrix. Required by MotionBlur shader
-* `mat4 prev_model`: Frame -1 (previous) Model matrix. Required by MotionBlur shader
-* `mat4 lightSpaceMatrix`: Light0 Space Matrix. Useful for ShadowMapping shaders
-* `vec3 color_ambient`: Ambient color of our 3dModel
-* `vec3 color_specular`: Specular color of our 3dModel
-* `float strenght_specular`: Specular strenght of our 3dModel
-* `vec3 color_diffuse`: Diffuse color of our 3dModel
-* `sampler2D texture_diffuseX`: Diffuse texture (X is a number that goes from 1 to N)
-* `sampler2D texture_specularX`: Specular texture (X is a number that goes from 1 to N)
-* `sampler2D texture_normalX`: Normal texture (X is a number that goes from 1 to N)
-* `sampler2D texture_heightX`: Height texture (X is a number that goes from 1 to N)
-* `sampler2D texture_unknownX`: Unknown texture (X is a number that goes from 1 to N)
+* `uniform mat4 projection`: Projection matrix
+* `uniform mat4 view`: View matrix
+* `uniform mat4 model`: Model matrix
+* `uniform mat4 prev_projection`: Frame -1 (previous) Projection matrix. Required by MotionBlur shader
+* `uniform mat4 prev_view`: Frame -1 (previous) View matrix. Required by MotionBlur shader
+* `uniform mat4 prev_model`: Frame -1 (previous) Model matrix. Required by MotionBlur shader
+* `uniform mat4 lightSpaceMatrix`: Light0 Space Matrix. Useful for ShadowMapping shaders
+* `uniform vec3 color_ambient`: Ambient color of our 3dModel
+* `uniform vec3 color_specular`: Specular color of our 3dModel
+* `uniform float strenght_specular`: Specular strenght of our 3dModel
+* `uniform vec3 color_diffuse`: Diffuse color of our 3dModel
+* `uniform sampler2D texture_diffuseX`: Diffuse texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_specularX`: Specular texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_normalX`: Normal texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_heightX`: Height texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_unknownX`: Unknown texture (X is a number that goes from 1 to N)
 
 You can also send variables and samplers amnually by using the "SHADER VARIABLE" section, as described [here](https://github.com/Spontz/Phoenix/wiki#using-texture-variables-sampler2d), but with one consideration: if you are describing a `sampler2D` for example a shadowMap and you want to link it to a texture unit `2` and loading the input from the FBO 1, you will do something like this:
 
@@ -57,29 +57,31 @@ This means that has 3 texture units (0, 1 and 2), already reserved for the model
 Draws a skybox
 
 The parameters that are sent automatically to the shader are:
-* `mat4 projection`: Projection matrix
-* `mat4 view`: View matrix
-* `mat4 model`: Model matrix
-* `samplerCube skyBox`: textures containing the skybox
+* `uniform mat4 projection`: Projection matrix
+* `uniform mat4 view`: View matrix
+* `uniform mat4 model`: Model matrix
+* `uniform samplerCube skyBox`: textures containing the skybox
 
 # DrawVideo
 Draws a video, and we can use a shader as a post-production effect
 
 The parameters that are sent automatically to the shader are:
-* `mat4 model`: Model matrix
-* `sampler2D screenTexture`: The frame that we are rendering
+* `uniform mat4 model`: Model matrix
+* `uniform sampler2D screenTexture`: The frame that we are rendering
 
 # efxBloom
-Draws a Bloom effect
+Draws a Bloom effect. In order to work properly we must render our scene to an FBO with 2 attachments. The attachment 0 should contain the normal scene, and in the attachment 1 we will store the filtered scene with the content that we want to apply the "bloom" effect (the 'brights' scene).
 
-The parameters that are sent automatically to the shader are:
+Internally, this section uses 2 different shaders: first we apply a Blur effect to the attachment 1 (the 'brights' scene), and then uses a second shader to combine this blurred image to the original scene (which is stored in attachment 0).
 
-**For the Blur shader:**
+The **first shader (Blur)** has the following variables:
+* `uniform sampler2D image`: The image to blur
+* `uniform bool horizontal`: Variable that indicates if we want to to horizontal or vertical blur
+* `uniform float weight[5]`: heights to apply (in fact, this values are hardcoded in the shader, and does not need to be changed)
 
-* `float blurAmount`: Amount of blur to use
-* `sampler2D image`: texture to blur
+The **second shader (Bloom)** has the following variables:
 
-**For the Bloom shader:**
-
-* `sampler2D scene`: scene to draw
-* `sampler2D bloomBlur`: filtered scene to apply Bloom effect
+* `uniform sampler2D scene`: The scene image to bloom
+* `uniform sampler2D bloomBlur`: The image containing the 'brights' already blurred (from the previous shader)
+* `uniform float bloom`: The quantity of bloom to apply
+* `uniform float exposure`: The exposure to apply
