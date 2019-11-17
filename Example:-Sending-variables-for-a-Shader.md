@@ -83,6 +83,7 @@ Some notes about this shader:
 ** A `vec3` variable (3 floats) with the light color component (RGB)
 
 So, when drawing our scene (using the `drawScene` section), we should specify those variables, please see below the content of the section:
+
 **drawScene section content:**
 ```
 sModelFilePath /pool/models/nanosuit/nanosuit.obj
@@ -128,8 +129,23 @@ uniform vec3 lightColor v1:=1;v2:=1;v3:=1;
 uniform vec3 viewPos v1:=cam_posX;v2:=cam_posY;v3:=cam_posZ; 
 ```
 As you can see, we are using the following format in order to specify that the variable needs to be sent to the shader:
+
 `uniform <variable_type> <variable_name> v1:=<value>;`
+
 For example, if we want to send one float, we should write:
+
 `uniform float ambientStrength v1:=0.1;` --> In this example we are sending the value 0.1 to the `float` variable named `ambientStrength`
+
 And if we want to send a vector of 3 floats (vec3), we can use:
+
 `uniform vec3 lightPos v1:=3*sin(t);v2:=2*cos(t);v3:=1;` --> In this example we are sending the light position in a 'vec3' variable named `lightPos`. Please note that we can use some special variables (like `t` for the time), which are specified [here](https://github.com/Spontz/Phoenix/wiki#variables).
+
+Additional notes:
+* What about the `uniform sampler2D texture_diffuse1` variable? why is not being sent by the section?? Well, that is a variable that is automatically sent by the `drawScene` section (which are specified [here](https://github.com/Spontz/Phoenix/wiki#variables)), but if you want to send your own texture to the model, you could do it by specifying your own texture in the section, like this:
+
+`uniform sampler2D texture_diffuse1 0 /pool/textures/my_texture.jpg`
+
+Or using an fbo! like this:
+`uniform sampler2D texture_diffuse1 0 fbo2`
+
+If you want to know more about sending textures to the shaders, please check the [following link](https://github.com/Spontz/Phoenix/wiki#using-texture-variables-sampler2d).
