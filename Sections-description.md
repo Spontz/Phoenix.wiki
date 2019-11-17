@@ -143,3 +143,30 @@ string BlurAmount:=10;
 sVShaderPath /resources/shaders/sections/efxBlur.vert
 sVShaderPath /resources/shaders/sections/efxBlur.frag
 ```
+
+# efxFader
+Fades between 2 colors (in RGB format).
+
+The shader has the following variables:
+* `uniform float blend`: float form 0.0 to 1.0 that indicates the level of blending (0 means that the Origin color is drawn, and 1.0 means that the Destiny color is drawn)
+* `uniform vec4 ColorOrigin`: Variable with the Origin color
+* `uniform vec4 ColorDestiny`: Variable with the Destiny color
+
+An example of this section could be:
+```
+; Draws a quad with the 2 colors specified
+; The color of the quad will change from ColorOrigin to ColorDestiny
+; For better results, choose the following blend modes:
+; SRC_ALPHA - ONE_MINUS_SRC_ALPHA
+
+; efxFader shader files
+sVShaderPath /resources/shaders/sections/efxFader.vert
+sVShaderPath /resources/shaders/sections/efxFader.frag
+
+; Define the blending to use form color Origin to Destiny (form 0.0 to 1.0)
+uniform float blend v1:=0.5+0.5*sin(t*1);
+
+; Define the 2 colors to be mixed
+uniform vec4 ColorOrigin v1:=1; v2:=0; v3:=0; v4:=0.5;
+uniform vec4 ColorDestiny v1:=0; v2:=1; v3:=0; v4:=0.6;
+```
