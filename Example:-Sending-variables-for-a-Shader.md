@@ -130,7 +130,7 @@ uniform vec3 viewPos v1:=cam_posX;v2:=cam_posY;v3:=cam_posZ;
 ```
 As you can see, we are using the following format in order to specify that the variable needs to be sent to the shader:
 
-`uniform <variable_type> <variable_name> v1:=<value>;`
+`uniform <variable_type> <variable_name> v1:=<value1>;vN:=<valueN>;`
 
 For example, if we want to send one float, we should write:
 
