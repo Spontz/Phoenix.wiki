@@ -145,7 +145,7 @@ sVShaderPath /resources/shaders/sections/efxBlur.frag
 ```
 
 # efxFader
-Fades between 2 colors (in RGB format).
+Fades between 2 colors (in float RGBA format).
 
 The shader has the following variables:
 * `uniform float blend`: float form 0.0 to 1.0 that indicates the level of blending (0 means that the Origin color is drawn, and 1.0 means that the Destiny color is drawn)
