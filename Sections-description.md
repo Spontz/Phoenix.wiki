@@ -1,5 +1,14 @@
+# DrawImage
+Draws a 2D image on screen
+
+The parameters that are sent automatically to the shader are:
+* `mat4 projection`: Projection matrix
+* `mat4 view`: View matrix
+* `mat4 model`: Model matrix
+* `sampler2D screenTexture`: texture of our image that want to render
+
 # DrawScene
-Draws a scene :)
+Draws a 3D scene :)
 
 The parameters that are sent automatically to the shader are:
 * `mat4 projection`: Projection matrix
@@ -43,3 +52,34 @@ How to know the number of texture units needed by a 3d model? Look into the log 
     Info  [35.4097]   The mesh has 0 unknownMaps
 
 This means that has 3 texture units (0, 1 and 2), already reserved for the model
+
+# DrawSkybox
+Draws a skybox
+
+The parameters that are sent automatically to the shader are:
+* `mat4 projection`: Projection matrix
+* `mat4 view`: View matrix
+* `mat4 model`: Model matrix
+* `samplerCube skyBox`: textures containing the skybox
+
+# DrawVideo
+Draws a video, and we can use a shader as a post-production effect
+
+The parameters that are sent automatically to the shader are:
+* `mat4 model`: Model matrix
+* `sampler2D screenTexture`: The frame that we are rendering
+
+# efxBloom
+Draws a Bloom effect
+
+The parameters that are sent automatically to the shader are:
+
+**For the Blur shader:**
+
+* `float blurAmount`: Amount of blur to use
+* `sampler2D image`: texture to blur
+
+**For the Bloom shader:**
+
+* `sampler2D scene`: scene to draw
+* `sampler2D bloomBlur`: filtered scene to apply Bloom effect
