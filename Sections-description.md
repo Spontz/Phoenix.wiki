@@ -170,3 +170,27 @@ uniform float blend v1:=0.5+0.5*sin(t*1);
 uniform vec4 ColorOrigin v1:=1; v2:=0; v3:=0; v4:=0.5;
 uniform vec4 ColorDestiny v1:=0; v2:=1; v3:=0; v4:=0.6;
 ```
+
+# efxMotionBlur
+Draws the scene with the motion blur effect: it blurs the areas where motion is detected. This effect uses an fbo as input, the FBO must have 2 attachments in RGBA_16F format. The attachment 0 should contain the normal scene and the attachment 1 should contain the velocity image (the areas where motion has been detected).
+
+The parameters that are sent automatically to the shader are:
+* `uniform sampler2D scene`: normal scene
+* `uniform sampler2D velocity`: motion scene
+* `uniform float uVelocityScale`: This is needed for adapting the effect to any framerate (uVelocityScale = currentFps / targetFps)
+
+An example of this section could be:
+```
+; Draws the scene with the motion blur effect
+; The input FBO must have 2 attachments
+; Attachment 0 should contain the normal scene (format: RGBA_16F)
+; Attachment 1 should contain the velocity image (format: RGBA_16F)
+; Final image = Attachment 0 + Motion Blur (Attachment 1)
+fFboUnit 4
+
+; Scale FPS (recommended values 10 to 60)
+fFPSScale 15
+
+sVShaderPath /resources/shaders/sections/efxMotionBlur.vert
+sFShaderPath /resources/shaders/sections/efxMotionBlur.frag
+```
