@@ -76,11 +76,11 @@ Some notes about this shader:
 * The `out` variable is actually the colot hat we want to draw on screen
 * The `in` variables come form the Vertex Shader, and should match the same type and name that we wrote on the vertex shader
 * The `uniform` variables are the ones that will come from our section, so, in order to properly run with this shader, we should specify in our section the following parameters:
-** A `float` variable with the ambient color strength
-** A `float` variable with the specular color strength
-** A `vec3` variable (3 floats) with the light position
-** A `vec3` variable (3 floats) with the viewer position (the camera position)
-** A `vec3` variable (3 floats) with the light color component (RGB)
+- [ ] A `float` variable with the ambient color strength
+- [ ] A `float` variable with the specular color strength
+- [ ] A `vec3` variable (3 floats) with the light position
+- [ ] A `vec3` variable (3 floats) with the viewer position (the camera position)
+- [ ] A `vec3` variable (3 floats) with the light color component (RGB)
 
 So, when drawing our scene (using the `drawScene` section), we should specify those variables, please see below the content of the section:
 
