@@ -149,8 +149,8 @@ Fades between 2 colors (in float RGBA format).
 
 The shader has the following variables:
 * `uniform float blend`: float form 0.0 to 1.0 that indicates the level of blending (0 means that the Origin color is drawn, and 1.0 means that the Destiny color is drawn)
-* `uniform vec4 ColorOrigin`: Variable with the Origin color
-* `uniform vec4 ColorDestiny`: Variable with the Destiny color
+* `uniform vec4 ColorOrigin`: Variable with the Origin color (RGBA format, form 0.0 to 1.0 each variable)
+* `uniform vec4 ColorDestiny`: Variable with the Destiny color (RGBA format, form 0.0 to 1.0 each variable)
 
 An example of this section could be:
 ```
