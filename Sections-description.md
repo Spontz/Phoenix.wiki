@@ -54,7 +54,7 @@ How to know the number of texture units needed by a 3d model? Look into the log 
 This means that has 3 texture units (0, 1 and 2), already reserved for the model
 
 # DrawSceneMatrix
-It uses several 3D instances of the same 3D model, by using another 3D model as "reference". It captures the vertex of the reference model, and on each vertex, draws a 3D model.
+It draws several instances of the same 3D model, by using another 3D model as "reference". It captures the vertex of the reference model, and on each vertex, draws a 3D model.
 Essentially, uses the sames parameters as the [drawScene section](https://github.com/Spontz/Phoenix/wiki/Sections-description#drawscene), but with a reference model. The 2 models are specified in the SPO file:
 ```
 ; Reference Scene (it will be used to capture the 3d vertex, and use those vertices for drawing the model)
