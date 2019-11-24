@@ -53,6 +53,34 @@ How to know the number of texture units needed by a 3d model? Look into the log 
 
 This means that has 3 texture units (0, 1 and 2), already reserved for the model
 
+# DrawSceneMatrix
+It uses several 3D instances of the same 3D model, by using another 3D model as "reference". It captures the vertex of the reference model, and on each vertex, draws a 3D model.
+Essentially, uses the sames parameters as the [drawScene section](https://github.com/Spontz/Phoenix/wiki/Sections-description#drawscene), but with a reference model. The 2 models are specified in the SPO file:
+```
+; Reference Scene (it will be used to capture the 3d vertex, and use those vertices for drawing the model)
+sMatrixModelFilePath /pool/models/cube/cube.obj
+
+; Scene to draw on each vertex
+sModelFilePath /pool/models/cube/cube.obj
+sVShaderPath /pool/models/cube/basic.vert
+sFShaderPath /pool/models/cube/basic.frag
+```
+In the "objects positioning" section we can use `n` as a variable to identify the object that is being drawn. (`n` goes from 0 to the number of unique vertices of our reference 3D model.
+
+For instance, in the example below, you can see that the rotation speed is influenced by the number of the element, so, the first element will not be rotated (`n`=0), the second one will be rotated at same speed as `t` (`n`=1), the third one at double speed (`n`=2), and so on:
+```
+; ******************************************************************
+; * OBJECTS POSITIONING (n is used to identify the object to draw) *
+; ******************************************************************
+; Translation for object n
+string tx:=0; ty:=0; tz:=0;
+; Rotation for object n
+string rx:=0; ry:=180*sin(t*n); rz:=0;
+; Scale for object n
+string sx:=0.5; sy:=0.5; sz:=0.5;
+```
+Please note that this `n` variable is also being sent to the shader, so you can use `uniform float n;` in order to use that variable too in your shaders! super fun!!!
+
 # DrawSkybox
 Draws a skybox
 
