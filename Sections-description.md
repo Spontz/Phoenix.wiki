@@ -65,7 +65,7 @@ sModelFilePath /pool/models/cube/cube.obj
 sVShaderPath /pool/models/cube/basic.vert
 sFShaderPath /pool/models/cube/basic.frag
 ```
-In the "objects positioning" section we can use `n` as a variable to identify the object that is being drawn. (`n` goes from 0 to the number of unique vertices of our reference 3D model.
+In the "objects positioning" section we can use `n` as a variable to identify the object that is being drawn (`n` goes from 0 to the number of unique vertices of our reference 3D model).
 
 For instance, in the example below, you can see that the rotation speed is influenced by the number of the element, so, the first element will not be rotated (`n`=0), the second one will be rotated at same speed as `t` (`n`=1), the third one at double speed (`n`=2), and so on:
 ```
