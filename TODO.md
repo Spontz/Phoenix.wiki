@@ -12,12 +12,9 @@
 * In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
 ### Integration with Editor
-* SectionManager::setSectionsStartTime accepts sections to be supplied by coma "," but as far as I have seen, the editor always send the sections one by one... we must check with Ivan how the sections are being sent by the editor, because some code could be potentially removed
+* SectionManager::setSectionsStartTime accepts sections to be supplied by coma "," but as far as I have seen, the editor always send the sections one by one... we must check with Ivan how the sections are being sent by the editor, because some code could be cleaned
 ### Sections
 * ParticleSystem: To implement a new section that just draw emitters, but does not emit anything. The idea is that for this section the emitters position are refreshed on every frame
-* ParticleSystem: Implement variables of the section ParticleMatrix
-* ParticleSystem: Move the shaders from "resources" to "pool" folder, and specify the shaders in the "particleMatrix" section file, so the particles movement can be defined by editing the shader
-* particleMatrix: Use the texture for particles in "pool" folder, and remove from "resources"
 * drawScene: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
 ***
 Done:
@@ -31,6 +28,7 @@ Done:
 3. Add variables in the math library, so any shader can use that light
 4. Enable a flag in the section for drawing the light position, so we can see where it is
 * skinnedMesh: delete this class
+* ParticleSystem: Move the shaders from "resources" to "pool" folder, and specify the shaders in the "particleMatrix" section file, so the particles movement can be defined by editing the shader -> Now it can be specified in the section file
 ### Sections
 * Implement efxBlur (based in the 1st pass of efxBloom)
 * Video: With full FFMPEG support!
@@ -41,6 +39,7 @@ Not needed: create variables for projection (variable = projPerspective), view (
 * ObjectAnimShader: Support textured models, merge SkinnedMesh class with Mesh class --> Merged in drawScene section
 * objectShader --> delete
 * objectAnimShader --> delete
+* particleScene: Use the texture for particles in "pool" folder, and remove from "resources"
 ### Sound
 * BASS: implement sound_channels(): Not implemented, not really required
 * BASS: Implement spectrum analyzer (beat detection): Not implemented, not really required
