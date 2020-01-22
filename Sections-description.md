@@ -81,6 +81,73 @@ string sx:=0.5; sy:=0.5; sz:=0.5;
 ```
 Please note that this `n` variable is also being sent to the shader, so you can use `uniform float n;` in order to use that variable too in your shaders! super fun!!!
 
+# DrawParticles
+It draws several particles. The movement, size and color of each particle should be defined in the Vertex/Geometry/Fragment shaders. The shaders and the number of particles to draw are specified in the SPO file like this:
+```
+; Shaders path
+sVShaderPath /pool/shaders/drawParticles/drawParticles.vert
+sGShaderPath /pool/shaders/drawParticles/drawParticles.geom
+sFShaderPath /pool/shaders/drawParticles/drawParticles.frag
+
+; Particle number
+fNumParticles 3000
+```
+Then you need to position the particle matrix by using the following parameters:
+```
+; ******************************
+; * PARTICLE MATRIX POSITIONING *
+; ******************************
+; Translation
+string tx:=1;ty:=0; tz:=-2;
+; Rotation
+string rx:=0; ry:=0; rz:=0;
+; Scale
+string sx:=1; sy:=1; sz:=1;
+```
+And finally specify the Shader Variables:
+```
+; **********************
+; ** SHADER VARIABLES **
+; **********************
+uniform float fParticleSize v1:=0.1;
+uniform sampler2D partTexture 0 /resources/textures/dust.png
+uniform float fParticlesDrawn v1:=999999;
+```
+In the shaders (normally in the Vertex Shader), you can define the behavior of each individual particle (position, color, etc..), for example, this is a vertex shader:
+```
+#version 440 core
+layout (location = 0) in vec3 position;
+layout (location = 1) in int ID;
+
+uniform float gTime;
+uniform mat4 gModel;
+uniform float gNumParticles;
+
+out int ID0;
+out vec3 Color0;
+
+#define PI 3.1415926535897932384626433832795
+
+void main(void)
+{
+	ID0 = ID; // Send the particle ID to Geometry shader
+	
+	float zero_to_one = ID / gNumParticles;
+	float sphere = 2.0* PI * zero_to_one;
+	
+	// Calculate the color of the particle
+	//Color0 = vec3(1.0, 0.5+0.5*sin(gTime), 1.0);
+	Color0 = vec3(1+sin(((sphere-PI)/2.0)+gTime), 0.0, 0.0);//0.5+0.5*sin(gTime), 1.0);
+
+	// Calculate the new position of the particle
+	vec3 new_position = vec3(0.5 * sin(sphere), 1.0 * sin(gTime), 0.5 * cos(sphere));
+
+
+	gl_Position = gModel * vec4(new_position, 1.0);
+}
+```
+As you can see, by using some internal variables (like `ID` or `gNumParticles`, which are already defined by the section and automatically send to the shader, you can play with your particles and move them around.
+
 # DrawSkybox
 Draws a skybox
 
