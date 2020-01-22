@@ -136,7 +136,6 @@ void main(void)
 	float sphere = 2.0* PI * zero_to_one;
 	
 	// Calculate the color of the particle
-	//Color0 = vec3(1.0, 0.5+0.5*sin(gTime), 1.0);
 	Color0 = vec3(1+sin(((sphere-PI)/2.0)+gTime), 0.0, 0.0);//0.5+0.5*sin(gTime), 1.0);
 
 	// Calculate the new position of the particle
@@ -146,7 +145,14 @@ void main(void)
 	gl_Position = gModel * vec4(new_position, 1.0);
 }
 ```
-As you can see, by using some internal variables (like `ID` or `gNumParticles`, which are already defined by the section and automatically send to the shader, you can play with your particles and move them around.
+As you can see, by using some internal variables (like `ID` or `gNumParticles`), which are already defined by the section and automatically send to the shader, you can play with your particles and move them around.
+
+The parameters that are sent automatically to the shader are:
+* `layout (location = 0) in vec3 position`: The initial position of the particle... not really useful, because will be overwritten in the shader
+* `layout (location = 1) in int ID`: ID of the particle: from 0 to `gNumParticles`
+* `uniform float gTime`: Time of the section
+* `uniform mat4 gModel`: Model matrix
+* `uniform float gNumParticles`: max number of particles
 
 # DrawSkybox
 Draws a skybox
