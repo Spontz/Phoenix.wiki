@@ -116,8 +116,7 @@ uniform float fParticlesDrawn v1:=999999;
 In the shaders (normally in the Vertex Shader), you can define the behavior of each individual particle (position, color, etc..), for example, this is a vertex shader:
 ```
 #version 440 core
-layout (location = 0) in vec3 position;
-layout (location = 1) in int ID;
+layout (location = 0) in int ID;
 
 uniform float gTime;
 uniform mat4 gModel;
@@ -148,8 +147,7 @@ void main(void)
 As you can see, by using some internal variables (like `ID` or `gNumParticles`), which are already defined by the section and automatically send to the shader, you can play with your particles and move them around.
 
 The parameters that are sent automatically to the shader are:
-* `layout (location = 0) in vec3 position`: The initial position of the particle... not really useful, because will be overwritten in the shader
-* `layout (location = 1) in int ID`: ID of the particle: from 0 to `gNumParticles`
+* `layout (location = 0) in int ID`: ID of the particle: from 0 to `gNumParticles`
 * `uniform float gTime`: Time of the section
 * `uniform mat4 gModel`: Model matrix
 * `uniform float gNumParticles`: max number of particles
