@@ -152,6 +152,14 @@ The parameters that are sent automatically to the shader are:
 * `uniform mat4 gModel`: Model matrix
 * `uniform float gNumParticles`: max number of particles
 
+# DrawParticlesScene
+Essentially is the same as "DrawParticles" but the number of particles is defined by the number of vertices of the 3D model given, and the initial position of the particles is also the 3D model vertex position.
+The only difference is that here we don't specify the number of particles, but the reference 3D model:
+```
+; Model to place the particles
+sModelFilePath /pool/models/anim/anim.md5mesh
+```
+
 # DrawEmitterScene
 It draws several particle emitters, each emitter will be placed in the vertex of a given 3D model.
 
