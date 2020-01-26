@@ -152,6 +152,17 @@ The parameters that are sent automatically to the shader are:
 * `uniform mat4 gModel`: Model matrix
 * `uniform float gNumParticles`: max number of particles
 
+# DrawEmitterScene
+It draws several particle emitters, each emitter will be placed in the vertex of a given 3D model.
+
+The paramters that are automatically sent to the shader are:
+* `uniform float gDeltaTime`: DeltaTime (time difference between the current Time and the previous render Time)
+* `uniform float gTime`: global Time
+* `uniform vec3 force`: Force applied globally to all the particles (for example: Gravity, wind, etc.)
+* `uniform sampler1D gRandomTexture`: A random texture (useful for random values)
+* `uniform float fEmissionTime`: Time to emit a particle
+* `uniform float fParticleLifetime`: Particle Life time
+
 # DrawSkybox
 Draws a skybox
 
