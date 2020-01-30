@@ -17,11 +17,13 @@
 
 ## Camera keys
 * Capture camera position: SPACE
-* Move camera forward: UP
-* Move camera backwards: DOWN
-* Move camera left: LEFT
-* Move camera right: RIGHT
-* Change Camera Speed: RIGHT ALT
+* Move camera forward: W
+* Move camera backwards: S
+* Move camera left: A
+* Move camera right: D
+
+* Increase Camera Speed: PAGE UP
+* Decrease Camera Speed: PAGE DOWN
 * Reset camera position: R
 
 # Engine formulas and variables
