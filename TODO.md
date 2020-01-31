@@ -14,6 +14,8 @@
 ### Integration with Editor
 * SectionManager::setSectionsStartTime accepts sections to be supplied by coma "," but as far as I have seen, the editor always send the sections one by one... we must check with Ivan how the sections are being sent by the editor, because some code could be cleaned
 ### Sections
+* drawCameraScene: Create a section that can move the camera with a reference 3D scene
+* drawScene: allow camera read
 * ParticleSystem: To implement a new section that just draw emitters, but does not emit anything. The idea is that for this section the emitters position are refreshed on every frame
 * drawScene: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
 ***
