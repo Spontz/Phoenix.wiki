@@ -195,7 +195,9 @@ An example of a `setVariable` section could be:
 string var1:=10*sin(t);
 string var2:=10*cos(t);
 ```
-This example will store in `var1` the value of `10*sin(t)` so it can be used in any other section.
+This example will store in `var1` the value of `10*sin(t)` so it can be used in any other section. In the same section we can modify as many variables we want, as you can see in the previous example, `var2` has been also modified.
+
+The formulas to be used in this section are using the ExprTK library described [here](http://www.partow.net/programming/exprtk/index.html).
 
 # efxBloom
 Draws a Bloom effect. In order to work properly we must render our scene to an FBO with 2 attachments. The attachment 0 should contain the normal scene, and in the attachment 1 we will store the filtered scene with the content that we want to apply the "bloom" effect (the 'brights' scene).
