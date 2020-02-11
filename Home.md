@@ -57,6 +57,10 @@ The other variables that are "built in", and can be used anytime are:
 * beat: Beat detection of the music (from 0.0 to 1.0)
 * fps: FPS of the demo
 
+Multipurpose variables:
+
+* var[0 to 9]: Can be used as a multipurpose variable. Each variable stores a float value
+
 Camera data:
 
 * cam_pos[X/Y/Z]: Position of the camera (X/Y/Z)
