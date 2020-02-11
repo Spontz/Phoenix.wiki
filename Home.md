@@ -60,6 +60,7 @@ The other variables that are "built in", and can be used anytime are:
 Multipurpose variables:
 
 * var[0 to 9]: Can be used as a multipurpose variable. Each variable stores a float value
+Multipurpose variables can be shared between sections. For example, you can set a value in "var1" and then read that value in another section. You can change the variable values by using the "setVariable" section.
 
 Camera data:
 
