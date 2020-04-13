@@ -1,6 +1,5 @@
 # Camera
-Modify the camera position
-A section example is:
+Modify the camera position. A section example cound be:
 ```
 ; FreeCamera: 0=Using spline file, 1=Free Camera (only works in debug mode)
 fFreeCamera 0
