@@ -1,3 +1,24 @@
+# Camera
+Modify the camera position
+A section example is:
+```
+; FreeCamera: 0=Using spline file, 1=Free Camera (only works in debug mode)
+fFreeCamera 0
+
+; Spline file that defines the camera movement
+cCameraFile /pool/cameras/camera.cam
+
+; Camera offset modifiers (optional)
+sValues PosX:=0;	PosY:=0;		PosZ:=0;
+sValues Yaw:=0;		Pitch:=0;		Zoom:=0;
+```
+* `fFreeCamera`: allows to set the camera free, or linked to a spline file
+* `cCameraFile`: allows to define the spline file that the camera should follow (these files can be created by pressing `space` on the engine)
+* Camera offset modifiers are optional formulas that allow to modify the camera parameters, for example, if we want to modify the X position of the camera based on the music beat, we can type: 
+```
+sValues PosX:=10*beat; PosY:=0; PosZ:=0;
+```
+
 # DrawImage
 Draws a 2D image on screen
 
