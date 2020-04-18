@@ -56,6 +56,9 @@ The other variables that are "built in", and can be used anytime are:
 * tdemo: Time of the demo in seconds
 * beat: Beat detection of the music (from 0.0 to 1.0)
 * fps: FPS of the demo
+* mouseX (only in debug mode): X coordinates of the mouse when you ress right-click. It goes from -0.5 to 0.5
+* mouseY (only in debug mode): Y coordinates of the mouse when you ress right-click. It goes from -0.5 to 0.5
+
 
 Multipurpose variables:
 
