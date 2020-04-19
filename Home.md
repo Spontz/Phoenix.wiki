@@ -51,44 +51,44 @@ Or, if using formulas in shaders, like this:
 For shaders, the variables that are sent to the shader are named: `v1`,`v2`,`v3` and `v4`
 The other variables that are "built in", and can be used anytime are:
 
-* `t`: Time of the section in seconds
-* `tend`: Section time end
-* `tdemo`: Time of the demo in seconds
-* `beat`: Beat detection of the music (from 0.0 to 1.0)
-* `fps`: FPS of the demo
+* `t` Time of the section in seconds
+* `tend` Section time end
+* `tdemo` Time of the demo in seconds
+* `beat` Beat detection of the music (from 0.0 to 1.0)
+* `fps` FPS of the demo
 
 Multipurpose variables:
 
-* var[0 to 9]: Can be used as a multipurpose variable. Each variable stores a float value
+* `var[0 to 9]` Can be used as a multipurpose variable. Each variable stores a float value
 Multipurpose variables can be shared between sections. For example, you can set a value in "var1" and then read that value in another section. You can change the variable values by using the ["setVariable" section](https://github.com/Spontz/Phoenix/wiki/Sections-description#setvariable).
 
 Camera data:
 
-* cam_pos[X/Y/Z]: Position of the camera (X/Y/Z)
-* cam_up[X/Y/Z]: Up vector of the camera (X/Y/Z)
-* cam_yaw: Yaw of the camera
-* cam_pitch: Pitch of the camera
-* cam_zoom: Zoom value of the camera
+* `cam_pos[X/Y/Z]` Position of the camera (X/Y/Z)
+* `cam_up[X/Y/Z]` Up vector of the camera (X/Y/Z)
+* `cam_yaw` Yaw of the camera
+* `cam_pitch` Pitch of the camera
+* `cam_zoom` Zoom value of the camera
 
 Lights data:
 
 N = Light number (from 0 to 3)
-* lightN_pos[X/Y/Z]: Light Position (X/Y/Z)
-* lightN_dir[X/Y/Z]: Light Direction (X/Y/Z)
-* lightN_colAmb[R/G/B]: Light Ambient Color (R/G/B)
-* lightN_colDif[R/G/B]: Light Diffuse Color (R/G/B)
-* lightN_colSpc[R/G/B]: Light Specular Color (R/G/B)
+* `lightN_pos[X/Y/Z]` Light Position (X/Y/Z)
+* `lightN_dir[X/Y/Z]` Light Direction (X/Y/Z)
+* `lightN_colAmb[R/G/B]` Light Ambient Color (R/G/B)
+* `lightN_colDif[R/G/B]` Light Diffuse Color (R/G/B)
+* `lightN_colSpc[R/G/B]` Light Specular Color (R/G/B)
 
 Viewport data:
 
-* vpWidth: Viewport width of the window (in pixels)
-* vpHeight: Viewport height of the window (in pixels)
-* aspectRatio: aspectRatio of the window
+* `vpWidth` Viewport width of the window (in pixels)
+* `vpHeight` Viewport height of the window (in pixels)
+* `aspectRatio` aspectRatio of the window
 
 Fbo data:
 
-* fboXWidth: Width in pixels of the fbo X ('X' goes from 0 to 24)
-* fboXHeight: Height in pixels of the fbo X ('X' goes from 0 to 24)
+* `fboXWidth` Width in pixels of the fbo X ('X' goes from 0 to 24)
+* `fboXHeight` Height in pixels of the fbo X ('X' goes from 0 to 24)
 
 Debug variables (only work when the engine is in debug mode):
 
