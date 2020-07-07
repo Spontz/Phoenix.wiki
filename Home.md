@@ -1,13 +1,16 @@
 # Engine Usage keys
 ## Control keys
 * Exit Demo : ESC
-* Take Screenshot: PRINTSCREEN -> Not implemented yet
-* Show time on log file: ENTER
-* Show time on screen: T (only works if the engine is in debug mode)
-* Show FPS's on screen: Y (only works if the engine is in debug mode)
-* Show which sections that are being drawn, and some information related to them: U (only works if the engine is in debug mode)
-* Show FBO's content on screen: F (only works if the engine is in debug mode)
-* Change FBO's Attachment content on screen: G (only works if the engine is in debug mode)
+
+## Debug information (only displayed if engine is in debug mode):
+* `1` Show FPS
+* `2` Show FPS Histogram
+* `3` Show Time, texture memory used, and other information
+* `4` Show FBO's
+* `5` Change FBO attachments to see
+* `6` Show which sections that are being drawn, and some information related to them
+* `7` Show sound information (beat and fft histogram)
+* 'ENTER' Print time on log file
 
 ## Playback control
 * `F1` PLAY / PAUSE
