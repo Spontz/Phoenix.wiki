@@ -10,8 +10,6 @@
 * Support "forceLoad" of textures and shaders in a configuration file, or only if it's in "slaveMode"
 * In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
-### Integration with Editor
-* SectionManager::setSectionsStartTime accepts sections to be supplied by coma "," but as far as I have seen, the editor always send the sections one by one... we must check with Ivan how the sections are being sent by the editor, because some code could be cleaned
 ### Sections
 * drawCameraScene: Create a section that can move the camera with a reference 3D scene
 * drawScene: allow camera read
