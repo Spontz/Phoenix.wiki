@@ -3,7 +3,6 @@
 * Check glDeleteTextures of FBO destructor... needed?
 * Change vpHeight and Width to int, and create 2 float variables for the exprtk
 ### Kernel
-* Implement mouse events (or is already done¿?)
 * fbo and texture binding... should we control in the manager if the binding is needed?
 * Add light support to mesh/model classes
 * Create a Bone class and remove all bone calculations from "Model" class
