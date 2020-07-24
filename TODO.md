@@ -3,11 +3,6 @@
 * Check glDeleteTextures of FBO destructor... needed?
 * Change vpHeight and Width to int, and create 2 float variables for the exprtk
 ### Kernel
-* implement this code in each section, so we will avoid calling GetInstance each time:
-```
-auto& demo_kernel = demokernel::GetInstance(); // Or just type "auto& demo_kernel = DEMO;"
-const std::string uri = demo_kernel.dataFolder + "/resources/shaders/sph/billboard.glsl";
-```
 * fbo and texture binding... should we control in the manager if the binding is needed?
 * Add light support to mesh/model classes
 * Create a Bone class and remove all bone calculations from "Model" class
@@ -16,6 +11,12 @@ const std::string uri = demo_kernel.dataFolder + "/resources/shaders/sph/billboa
 * In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
 ### Sections
+* implement this code in each section, so we will avoid calling GetInstance each time:
+```
+auto& demo_kernel = demokernel::GetInstance(); // Or just type "auto& demo_kernel = DEMO;"
+const std::string uri = demo_kernel.dataFolder + "/resources/shaders/sph/billboard.glsl";
+```
+* use the class aproach used in background section, but for all sections --> URGENT
 * drawCameraScene: Create a section that can move the camera with a reference 3D scene
 * drawScene: allow camera read
 * ParticleSystem: To implement a new section that just draw emitters, but does not emit anything. The idea is that for this section the emitters position are refreshed on every frame
