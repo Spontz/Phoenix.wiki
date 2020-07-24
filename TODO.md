@@ -5,7 +5,7 @@
 ### Kernel
 * implement this code in each section, so we will avoid calling GetInstance each time:
 ```
-auto& demo_kernel = demokernel::GetInstance();
+auto& demo_kernel = demokernel::GetInstance(); // Or just type "auto& demo_kernel = DEMO;"
 const std::string uri = demo_kernel.dataFolder + "/resources/shaders/sph/billboard.glsl";
 ```
 * fbo and texture binding... should we control in the manager if the binding is needed?
