@@ -11,7 +11,7 @@
 * In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
 ### Sections
-* implement this code in each section, so we will avoid calling GetInstance each time:
+* implement this code in the main Section class, so we will avoid calling GetInstance each time:
 ```
 auto& demo_kernel = demokernel::GetInstance(); // Or just type "auto& demo_kernel = DEMO;"
 const std::string uri = demo_kernel.dataFolder + "/resources/shaders/sph/billboard.glsl";
