@@ -87,8 +87,7 @@ So, when drawing our scene (using the `drawScene` section), we should specify th
 **drawScene section content:**
 ```
 sModelFilePath /pool/models/nanosuit/nanosuit.obj
-sVShaderPath /pool/models/nanosuit/nanosuitLights.vert
-sFShaderPath /pool/models/nanosuit/nanosuitLights.frag
+sShaderPath /pool/models/nanosuit/nanosuitLights.glsl
 
 fEnableDepthBufferClearing 0
 fEnableDrawWireframe 0
