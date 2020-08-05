@@ -10,6 +10,7 @@
 * `5` Change FBO attachments to see
 * `6` Show which sections that are being drawn, and some information related to them
 * `7` Show sound information (beat and fft histogram)
+* `0` Show engine and libraries versions
 * `ENTER` Print time on log file
 
 ## Playback control
