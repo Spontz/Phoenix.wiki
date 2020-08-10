@@ -3,7 +3,7 @@
 * Exit Demo : ESC
 
 ## Debug information (only displayed if engine is in debug mode):
-* `1` Show Information (FPS, demo statut, time, texture memory used, and other information)
+* `1` Show Information (FPS, demo status, time, texture memory used, and other information)
 * `2` Show FPS Histogram
 * `3` Show FBO's
 * `4` Change FBO attachments to see
