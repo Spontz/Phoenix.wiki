@@ -1,12 +1,7 @@
-### GL Driver
-* Check glDeleteTextures of FBO destructor... needed?
-* Change vpHeight and Width to int, and create 2 float variables for the exprtk
 ### Kernel
-* fbo and texture binding... should we control in the manager if the binding is needed?
 * Add light support to mesh/model classes
 * Create a Bone class and remove all bone calculations from "Model" class
 ### Features
-* Support "forceLoad" of textures and shaders in a configuration file, or only if it's in "slaveMode"
 * In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
 ### Sections
