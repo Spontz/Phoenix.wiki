@@ -10,7 +10,6 @@
 auto& demo_kernel = demokernel::GetInstance(); // Or just type "auto& demo_kernel = DEMO;"
 const std::string uri = demo_kernel.dataFolder + "/resources/shaders/sph/billboard.glsl";
 ```
-* use the class aproach used in background section, but for all sections --> URGENT
 * drawCameraScene: Create a section that can move the camera with a reference 3D scene
 * drawScene: allow camera read
 * ParticleSystem: To implement a new section that just draw emitters, but does not emit anything. The idea is that for this section the emitters position are refreshed on every frame
@@ -29,6 +28,7 @@ Done:
 * skinnedMesh: delete this class
 * ParticleSystem: Move the shaders from "resources" to "pool" folder, and specify the shaders in the "particleMatrix" section file, so the particles movement can be defined by editing the shader -> Now it can be specified in the section file
 ### Sections
+* use the class approach used in background section, but for all sections
 * Implement efxBlur (based in the 1st pass of efxBloom)
 * Video: With full FFMPEG support!
 * background: section optimized
