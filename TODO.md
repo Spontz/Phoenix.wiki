@@ -1,15 +1,11 @@
 ### Kernel
+* mathDriver: Allow to use constants in Shader math driver
 * Add light support to mesh/model classes
 * Create a Bone class and remove all bone calculations from "Model" class
 ### Features
 * In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
 ### Sections
-* implement this code in the main Section class, so we will avoid calling GetInstance each time:
-```
-auto& demo_kernel = demokernel::GetInstance(); // Or just type "auto& demo_kernel = DEMO;"
-const std::string uri = demo_kernel.dataFolder + "/resources/shaders/sph/billboard.glsl";
-```
 * drawCameraScene: Create a section that can move the camera with a reference 3D scene
 * ParticleSystem: To implement a new section that just draw emitters, but does not emit anything. The idea is that for this section the emitters position are refreshed on every frame
 * drawScene: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
