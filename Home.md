@@ -59,7 +59,7 @@ The other variables that are "built in", and can be used anytime are:
 * `t` Time of the section in seconds
 * `tend` Section time end
 * `tdemo` Time of the demo in seconds
-* `beatX` Beat detection of the music (from 0.0 to 1.0), you can use any of the existing beats `beat0` to `beat4`
+* `beatX` Beat detection of the music (from 0.0 to 1.0), you can use any of the existing beats: `beat0` to `beat4`
 * `fps` FPS of the demo
 
 Multipurpose variables:
