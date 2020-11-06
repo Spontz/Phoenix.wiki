@@ -8,7 +8,7 @@
 * `3` Show FBO's
 * `4` Change FBO attachments to see
 * `5` Show which sections that are being drawn, and some information related to them
-* `6` Show sound information (beat and fft histogram)
+* `6` Show sound information (spectrum analyzer)
 * `0` Show engine and libraries versions
 * `ENTER` Print time on log file
 
@@ -38,16 +38,16 @@ The formulas that can be used in the engine, can be like this:
 
 Or, if using formulas in shaders, like this:
 
-`uniform float scale v1:=1+0.25*beat;`
+`uniform float scale v1:=1+0.25*beat0;`
 
-`uniform vec3 color v1:=1.0;v2:=1+5.0*beat;v3:=1.0;`
+`uniform vec3 color v1:=1.0;v2:=1+5.0*beat0;v3:=1.0;`
 
 
 
 ## Considerations when writing formulas:
 
-* Equal (=) is written like this: `:=`, for example: `uniform float scale v1:=10*beat;`
-* At the end of any formula, we should write a semicolon `;`, for example: `uniform float scale v1:=10*beat;`
+* Equal (=) is written like this: `:=`, for example: `uniform float scale v1:=10*beat0;`
+* At the end of any formula, we should write a semicolon `;`, for example: `uniform float scale v1:=10*beat0;`
 * If you want to write multiple formulas, split them also with semicolon, for example: `uniform vec3 rotation v1:=90*sin(t); v2:=0; v3:=180*cos(t);`
 * A complete description of the formulas you can make can be found here: https://archive.codeplex.com/?p=fastmathparser
 
@@ -59,7 +59,7 @@ The other variables that are "built in", and can be used anytime are:
 * `t` Time of the section in seconds
 * `tend` Section time end
 * `tdemo` Time of the demo in seconds
-* `beatX` Beat detection of the music (from 0.0 to 1.0), you can use any of the existing beats 'beat0' to 'beat4'
+* `beatX` Beat detection of the music (from 0.0 to 1.0), you can use any of the existing beats `beat0` to `beat4`
 * `fps` FPS of the demo
 
 Multipurpose variables:
@@ -108,7 +108,7 @@ If you want to pass some variables to a shader via `float`,`vec2`,`vec3`or `vec4
 
 This will send a variable named `fill_color` with the value of (1,0,0) (red).
 
-`uniform float scale v1:=1+0.1*beat;`
+`uniform float scale v1:=1+0.1*beat0;`
 
 This will send a float variable named `scale` with a variable value, depending on the `beat` of our demo.
 
