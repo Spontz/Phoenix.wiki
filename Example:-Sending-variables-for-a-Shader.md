@@ -94,10 +94,11 @@ fEnableDrawWireframe 0
 
 ; Bones animation support disabled for this example
 fEnableAnimation 0
-fAnimationNumber 1
+fAnimationNumber 0
 sAnimationTime aTime:=0;
+; Camera of the scene to be used (-1 means no camera is being used)
+sCameraNumber CameraNumber:=-1;
 
-; ***************************************************************************************************
 ; OBJECT POSITIONING
 ; With this variables the engine will calculate the projection, view and models matrix for the shader
 ; ***************************************************************************************************
@@ -108,12 +109,11 @@ string rx:=0; ry:=0; rz:=0;
 ; Scale for object n
 string sx:=0.2; sy:=0.2; sz:=0.2;
 
-; ********************************************************************************
 ; SHADER VARIABLES
 ; Any other shader uniform variables used in the shader, should be configured here
 ; ********************************************************************************
 uniform float ambientStrength v1:=0.1;
-uniform float specularStrength v1:=0.5+2*beat;
+uniform float specularStrength v1:=0.5+2*beat0;
 uniform vec3 lightPos v1:=3*sin(t);v2:=2*cos(t);v3:=1; 
 uniform vec3 lightColor v1:=1;v2:=1;v3:=1;
 uniform vec3 viewPos v1:=cam_posX;v2:=cam_posY;v3:=cam_posZ; 
@@ -122,7 +122,7 @@ uniform vec3 viewPos v1:=cam_posX;v2:=cam_posY;v3:=cam_posZ;
 The most relevant lines of this section are the last ones, which are the ones that specify the variables that must be sent to our shader in order to work properly:
 ```
 uniform float ambientStrength v1:=0.1;
-uniform float specularStrength v1:=0.5+2*beat;
+uniform float specularStrength v1:=0.5+2*beat0;
 uniform vec3 lightPos v1:=3*sin(t);v2:=2*cos(t);v3:=1; 
 uniform vec3 lightColor v1:=1;v2:=1;v3:=1;
 uniform vec3 viewPos v1:=cam_posX;v2:=cam_posY;v3:=cam_posZ; 
