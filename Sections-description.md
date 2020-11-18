@@ -82,8 +82,7 @@ sMatrixModelFilePath /pool/models/cube/cube.obj
 
 ; Scene to draw on each vertex
 sModelFilePath /pool/models/cube/cube.obj
-sVShaderPath /pool/models/cube/basic.vert
-sFShaderPath /pool/models/cube/basic.frag
+sShaderPath /pool/models/cube/basic.glsl
 ```
 In the "objects positioning" section we can use `n` as a variable to identify the object that is being drawn (`n` goes from 0 to the number of unique vertices of our reference 3D model).
 
@@ -104,10 +103,8 @@ Please note that this `n` variable is also being sent to the shader, so you can 
 # DrawParticles
 It draws several particles. The movement, size and color of each particle should be defined in the Vertex/Geometry/Fragment shaders. The shaders and the number of particles to draw are specified in the SPO file like this:
 ```
-; Shaders path
-sVShaderPath /pool/shaders/drawParticles/drawParticles.vert
-sGShaderPath /pool/shaders/drawParticles/drawParticles.geom
-sFShaderPath /pool/shaders/drawParticles/drawParticles.frag
+; Shader path
+sShaderPath /pool/shaders/drawParticles/drawParticles.glsl
 
 ; Particle number
 fNumParticles 3000
@@ -254,13 +251,11 @@ fFboUnit 4
 ; Blur amount (10 recommended) - It has performance impacts
 string BlurAmount:=10.0;
 
-; Blur shader files
-sVShaderPath /resources/shaders/sections/efxBloom_blur.vert
-sVShaderPath /resources/shaders/sections/efxBloom_blur.frag
+; Blur shader file
+sShaderPath /resources/shaders/sections/efxBloom_blur.glsl
 
-; Bloom shader files
-sVShaderPath /resources/shaders/sections/efxBloom_bloom.vert
-sVShaderPath /resources/shaders/sections/efxBloom_bloom.frag
+; Bloom shader file
+sShaderPath /resources/shaders/sections/efxBloom_bloom.glsl
 
 ; Bloom Shader variables
 uniform float bloom v1:=1.0;
@@ -289,9 +284,8 @@ fFboUnit 4
 ; Blur amount (10 recommended) - It has performance impacts
 string BlurAmount:=10;
 
-; Blur shader files
-sVShaderPath /resources/shaders/sections/efxBlur.vert
-sVShaderPath /resources/shaders/sections/efxBlur.frag
+; Blur shader file
+sShaderPath /resources/shaders/sections/efxBlur.glsl
 ```
 
 # efxFader
@@ -309,9 +303,8 @@ An example of this section could be:
 ; For better results, choose the following blend modes:
 ; SRC_ALPHA - ONE_MINUS_SRC_ALPHA
 
-; efxFader shader files
-sVShaderPath /resources/shaders/sections/efxFader.vert
-sVShaderPath /resources/shaders/sections/efxFader.frag
+; efxFader shader file
+sShaderPath /resources/shaders/sections/efxFader.glsl
 
 ; Define the blending to use form color Origin to Destiny (form 0.0 to 1.0)
 uniform float blend v1:=0.5+0.5*sin(t*1);
@@ -341,6 +334,5 @@ fFboUnit 4
 ; Scale FPS (recommended values 10 to 60)
 fFPSScale 15
 
-sVShaderPath /resources/shaders/sections/efxMotionBlur.vert
-sFShaderPath /resources/shaders/sections/efxMotionBlur.frag
+sShaderPath /resources/shaders/sections/efxMotionBlur.glsl
 ```
