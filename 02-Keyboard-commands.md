@@ -4,7 +4,7 @@ Depending on engine status (debug/!debug), the keyboard commands are different:
 ## Control
 * Exit Demo : ESC
 
-# Keyboard commands on debug mode
+# Keyboard commands in debug mode
 ## Display information:
 * `1` Show Information (FPS, demo status, time, texture memory used, and other information)
 * `2` Show FPS Histogram
