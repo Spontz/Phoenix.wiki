@@ -1,0 +1,31 @@
+# Engine Usage keys
+## Control keys
+* Exit Demo : ESC
+
+## Debug information (only displayed if engine is in debug mode):
+* `1` Show Information (FPS, demo status, time, texture memory used, and other information)
+* `2` Show FPS Histogram
+* `3` Show FBO's
+* `4` Change FBO attachments to see
+* `5` Show which sections that are being drawn, and some information related to them
+* `6` Show sound information (spectrum analyzer)
+* `0` Show engine and libraries versions
+* `ENTER` Print time on log file
+
+## Playback control
+* `F1` PLAY / PAUSE
+* `F2` REWIND
+* `F3` FASTFORWARD
+* `F4` RESTART
+
+## Camera keys
+* Capture camera position: `SPACE`
+* Move camera forward: `W`
+* Move camera backwards: `S`
+* Move camera left: `A`
+* Move camera right: `D`
+* Roll camera left: `Q`
+* Roll camera right: `E`
+* Increase Camera Speed: `PAGE UP`
+* Decrease Camera Speed: `PAGE DOWN`
+* Reset camera position: `R`
