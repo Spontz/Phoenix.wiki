@@ -1,4 +1,4 @@
-# Keyboard control
+# Keyboard commands
 ## Control
 * Exit Demo : ESC
 
