@@ -13,6 +13,7 @@ The main libraries used are:
 * GLFW: OpenGL multiplatform library: https://github.com/glfw/glfw
 * GLAD: GL Extension manager
 * GLM: OpenGL Mathematics
+* Bass: Sound library: http://www.un4seen.com
 * Assimp: Open asset import library: https://github.com/assimp/assimp
 * stb: image loader: https://github.com/nothings/stb
 * exprtk: C++ mathematical expression evaluator: https://github.com/ArashPartow/exprtk
