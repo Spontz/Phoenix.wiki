@@ -3,7 +3,6 @@
 * Add light support to mesh/model classes
 * Create a Bone class and remove all bone calculations from "Model" class
 ### Features
-* In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
 ### Sections
 * drawCameraScene: Create a section that can move the camera with a reference 3D scene
@@ -45,3 +44,4 @@ Not needed: create variables for projection (variable = projPerspective), view (
 * Implement Splines support
 * Implement Camera manager: Not done, it does not make any sense
 * Support uploading shaders, even if has been already loaded (like we do in textures with forceLoad)
+* In debug mode, by pressing a key a 3D grid should be drawn, so we can know where is the position of everything
