@@ -1,7 +1,7 @@
 # How to compile the engine
 Quick steps:
 * Download and install CMake and git
-* Download the repository
+* Clone this repository
 * Execute the bootstrap bat file: this process will use vcpkg to download and compile all libraries and dependencies
 
 # Engine commands
