@@ -1,4 +1,7 @@
-# Engine CLI commands
+# How to compile the engine
+TBD
+
+# Engine commands
 ## Change data folder
 Use `Phoenix.exe -datafolder <new_data_folder>` to specify a new data folder, for example:
 
