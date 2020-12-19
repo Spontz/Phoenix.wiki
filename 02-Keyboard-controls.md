@@ -1,8 +1,9 @@
-# Engine Usage keys
-## Control keys
+# Keyboard control
+## Control
 * Exit Demo : ESC
 
-## Debug information (only displayed if engine is in debug mode):
+# Keyboard control on debug mode
+## Display information:
 * `1` Show Information (FPS, demo status, time, texture memory used, and other information)
 * `2` Show FPS Histogram
 * `3` Show FBO's
@@ -18,7 +19,7 @@
 * `F3` FASTFORWARD
 * `F4` RESTART
 
-## Camera keys
+## Camera control
 * Capture camera position: `SPACE`
 * Move camera forward: `W`
 * Move camera backwards: `S`
