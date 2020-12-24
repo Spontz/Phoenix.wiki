@@ -1,4 +1,6 @@
 ### Kernel
+* Create the model instance object based in: https://www.tomdalling.com/blog/modern-opengl/05-model-assets-and-instances/
+* Adapt the current "Model Instance" class to draw based on opengl model instancing to model, remove matrices from Model and Mesh classes
 * mathDriver: Allow to use constants in Shader math driver
 * Add light support to mesh/model classes
 * Create a Bone class and remove all bone calculations from "Model" class
