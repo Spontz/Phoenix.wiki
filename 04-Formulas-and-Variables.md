@@ -81,18 +81,18 @@ This will send a variable named `fill_color` with the value of (1,0,0) (red).
 This will send a float variable named `scale` with a variable value, depending on the `beat` of our demo.
 
 ### Using texture variables (sampler2D)
-In case we want to use a `sampler2D` variable (texture), the format should be: `uniform sampler2D <variable_name> <texture_unit> <texture_filename_path>`, for example:
+In case we want to use a `sampler2D` variable (texture), the format should be: `uniform sampler2D <variable_name> <texture_filename_path>`, for example:
 
-`uniform sampler2D texture_1 0 /pool/textures/my_texture.jpg`
+`uniform sampler2D texture_1 /pool/textures/my_texture.jpg`
 
-This will send a texture placed in `/pool/textures/my_texture.jpg` to the variable named `texture_1`, the `0` is required because it indicates the texture unit to use.
+This will send a texture placed in `/pool/textures/my_texture.jpg` to the variable named `texture_1`.
 
-`uniform sampler2D texture_1 0 /pool/textures/my_texture.jpg`
+`uniform sampler2D texture_1 /pool/textures/my_texture.jpg`
 
-`uniform sampler2D texture_2 1 /pool/textures/my_texture_2.jpg`
+`uniform sampler2D texture_2 /pool/textures/my_texture_2.jpg`
 
-In this case we will send 2 textures, one in texture unit 0 and the other one in the texture unit 1.
+In this case we will send 2 textures.
 
-`uniform sampler2D texture_1 0 fbo2`
+`uniform sampler2D texture_1 fbo2`
 
-In this case we are sending to the shader a texture named `texture_1` with the content of the `fbo` number 2, everything loaded in texture unit 0.
+In this case we are sending to the shader a texture named `texture_1` with the content of the `fbo` number 2
