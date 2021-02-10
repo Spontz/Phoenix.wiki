@@ -65,8 +65,8 @@ Fbo data:
 
 Debug variables (only work when the engine is in debug mode):
 
-* `mouseX`: X coordinates of the mouse when you ress right-click. It goes from -0.5 to 0.5
-* `mouseY`: Y coordinates of the mouse when you ress right-click. It goes from -0.5 to 0.5
+* `mouseX`: X coordinates of the mouse when you press right-click. It goes from -0.5 to 0.5
+* `mouseY`: Y coordinates of the mouse when you press right-click. It goes from -0.5 to 0.5
 
 ## Writing formulas for shaders
 ### Using simple variables (float, vec2, vec3 and vec4)
