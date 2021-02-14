@@ -32,7 +32,7 @@ Draws a 3D scene :)
 
 The parameters that are sent automatically to the shader are:
 
-** Matrix:
+**Matrix data:**
 * `uniform mat4 projection`: Projection matrix
 * `uniform mat4 view`: View matrix
 * `uniform mat4 model`: Model matrix
@@ -40,7 +40,8 @@ The parameters that are sent automatically to the shader are:
 * `uniform mat4 prev_view`: Frame -1 (previous) View matrix. Required by MotionBlur shader
 * `uniform mat4 prev_model`: Frame -1 (previous) Model matrix. Required by MotionBlur shader
 * `uniform mat4 lightSpaceMatrix`: Light0 Space Matrix. Useful for ShadowMapping shaders
-** Material data
+
+**Material data**
 * `uniform vec3 Material.Ka`: Ambient color of our 3dModel
 * `uniform vec3 Material.Ks`: Specular color of our 3dModel
 * `uniform float Material.KsStrenght`: Specular strenght of our 3dModel
