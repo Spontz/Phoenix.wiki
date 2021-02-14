@@ -31,6 +31,8 @@ The parameters that are sent automatically to the shader are:
 Draws a 3D scene :)
 
 The parameters that are sent automatically to the shader are:
+
+** Matrix:
 * `uniform mat4 projection`: Projection matrix
 * `uniform mat4 view`: View matrix
 * `uniform mat4 model`: Model matrix
@@ -38,15 +40,23 @@ The parameters that are sent automatically to the shader are:
 * `uniform mat4 prev_view`: Frame -1 (previous) View matrix. Required by MotionBlur shader
 * `uniform mat4 prev_model`: Frame -1 (previous) Model matrix. Required by MotionBlur shader
 * `uniform mat4 lightSpaceMatrix`: Light0 Space Matrix. Useful for ShadowMapping shaders
-* `uniform vec3 color_ambient`: Ambient color of our 3dModel
-* `uniform vec3 color_specular`: Specular color of our 3dModel
-* `uniform float strenght_specular`: Specular strenght of our 3dModel
-* `uniform vec3 color_diffuse`: Diffuse color of our 3dModel
+** Material data
+* `uniform vec3 Material.Ka`: Ambient color of our 3dModel
+* `uniform vec3 Material.Ks`: Specular color of our 3dModel
+* `uniform float Material.KsStrenght`: Specular strenght of our 3dModel
+* `uniform vec3 Material.Kd`: Diffuse color of our 3dModel
 * `uniform sampler2D texture_diffuseX`: Diffuse texture (X is a number that goes from 1 to N)
 * `uniform sampler2D texture_specularX`: Specular texture (X is a number that goes from 1 to N)
-* `uniform sampler2D texture_normalX`: Normal texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_ambientX`: Ambient texture (X is a number that goes from 1 to N)
 * `uniform sampler2D texture_heightX`: Height texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_normalX`: Normal texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_emissiveX`: Emissive texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_roughnessX`: Roughness texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_shininessX`: Shininess texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_ambientoclussionX`: Ambient Oclussion texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_metalness`: Metalness texture (X is a number that goes from 1 to N)
 * `uniform sampler2D texture_unknownX`: Unknown texture (X is a number that goes from 1 to N)
+* `uniform sampler2D texture_noneX`: None texture (X is a number that goes from 1 to N)
 
 You can also send variables and samplers manually by using the "SHADER VARIABLE" section, as described [here](https://github.com/Spontz/Phoenix/wiki#using-texture-variables-sampler2d), but with one consideration: if you are describing a `sampler2D` for example a shadowMap and you want to load the input from the FBO 1, you will do something like this:
 
