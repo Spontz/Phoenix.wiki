@@ -41,7 +41,7 @@ The parameters that are sent automatically to the shader are:
 * `uniform mat4 prev_model`: Frame -1 (previous) Model matrix. Required by MotionBlur shader
 * `uniform mat4 lightSpaceMatrix`: Light0 Space Matrix. Useful for ShadowMapping shaders
 
-**Material data**
+**Material data:**
 * `uniform vec3 Material.Ka`: Ambient color of our 3dModel
 * `uniform vec3 Material.Ks`: Specular color of our 3dModel
 * `uniform float Material.KsStrenght`: Specular strenght of our 3dModel
