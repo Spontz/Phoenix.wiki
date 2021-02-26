@@ -1,4 +1,5 @@
 ### Kernel
+* Major refactor: Remove all Graphics and Sound singletons, and leave them just as classes from DEMO object
 * Create the model instance object based in: https://www.tomdalling.com/blog/modern-opengl/05-model-assets-and-instances/
 * Adapt the current "Model Instance" class to draw based on opengl model instancing to model, remove matrices from Model and Mesh classes
 * mathDriver: Allow to use constants in Shader math driver
@@ -6,6 +7,7 @@
 * Create a Bone class and remove all bone calculations from "Model" class
 ### Features
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
+* Implement Scene section, with a proper rendering pipeline based on ECS system (using EnTT)
 ### Sections
 * drawScene: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
 ***
