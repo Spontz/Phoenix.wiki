@@ -73,7 +73,7 @@ void main()
 }
 ```
 Some notes about this shader:
-* The `out` variable is actually the colot hat we want to draw on screen
+* The `out` variable is actually the color that we want to draw on screen
 * The `in` variables come form the Vertex Shader, and should match the same type and name that we wrote on the vertex shader
 * The `uniform` variables are the ones that will come from our section, so, in order to properly run with this shader, we should specify in our section the following parameters:
 - [ ] A `float` variable with the ambient color strength
