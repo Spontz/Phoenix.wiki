@@ -30,7 +30,7 @@ void main()
 ```
 Some notes about this shader:
 * All the `layout` variables will be sent automatically by the section `drawScene`of the engine
-* The `mat4` variables with the names `model`,`view` and `projection` will be sent automatically also by the section `drawScene` of the engine. All these names are hardcoded in the sections in order to save you time when writing shaders. If you want to see the full list of variable names that you can use in the shader please check the following [link](https://github.com/Spontz/Phoenix/wiki#variables).
+* The `mat4` variables with the names `model`,`view` and `projection` will be sent automatically also by the section `drawScene` of the engine. All these names are hardcoded in the sections in order to save you time when writing shaders. If you want to see the full list of variable names that you can use in the shader please check the following [link](https://github.com/Spontz/Phoenix/wiki/04-Formulas-and-Variables#variables).
 * The `out` variables are variables that are calculated in the vertex shader, and then sent to the fragment shader
 
 **Fragment Shader:**
@@ -137,14 +137,14 @@ For example, if we want to send one float, we should write:
 
 And if we want to send a vector of 3 floats (vec3), we can use:
 
-`uniform vec3 lightPos v1:=3*sin(t);v2:=2*cos(t);v3:=1;` --> In this example we are sending the light position in a 'vec3' variable named `lightPos`. Please note that we can use some special variables (like `t` for the time), which are specified [here](https://github.com/Spontz/Phoenix/wiki#variables). Depending on the section, some other variables will be sent, in our case (`drawScene`), the list of additional variables sent by this section are specified [here](https://github.com/Spontz/Phoenix/wiki/Sections-description#drawscene).
+`uniform vec3 lightPos v1:=3*sin(t);v2:=2*cos(t);v3:=1;` --> In this example we are sending the light position in a 'vec3' variable named `lightPos`. Please note that we can use some special variables (like `t` for the time), which are specified [here](https://github.com/Spontz/Phoenix/wiki/04-Formulas-and-Variables#variables). Depending on the section, some other variables will be sent, in our case (`drawScene`), the list of additional variables sent by this section are specified [here](https://github.com/Spontz/Phoenix/wiki/Sections-description#drawscene).
 
 Additional notes:
-* What about the `uniform sampler2D texture_diffuse1` variable? why is not being sent by the section?? Well, that is a variable that is automatically sent by the `drawScene` section (which are specified [here](https://github.com/Spontz/Phoenix/wiki/Sections-description#drawscene)), but if you want to send your own texture to the model, you could do it by specifying your own texture in the section, like this:
+* What about the `uniform sampler2D texture_diffuse1` variable? why is not being sent by the section?? Well, that is a variable that is automatically sent by the `drawScene` section (which are specified [here](https://github.com/Spontz/Phoenix/wiki/03-Sections-description#drawscene)), but if you want to send your own texture to the model, you could do it by specifying your own texture in the section, like this:
 
-`uniform sampler2D texture_diffuse1 0 /pool/textures/my_texture.jpg`
+`uniform sampler2D texture_diffuse1 /pool/textures/my_texture.jpg`
 
 Or using an fbo! like this:
-`uniform sampler2D texture_diffuse1 0 fbo2`
+`uniform sampler2D texture_diffuse1 fbo2`
 
-If you want to know more about the format for sending textures to the shaders, please check the [following link](https://github.com/Spontz/Phoenix/wiki#using-texture-variables-sampler2d).
+If you want to know more about the format for sending textures to the shaders, please check the [following link](https://github.com/Spontz/Phoenix/wiki/04-Formulas-and-Variables#using-texture-variables-sampler2d).
