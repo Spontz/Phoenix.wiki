@@ -1,6 +1,8 @@
 ### Top priorities
 1. Abstract all engine into "Demo" class, create a new project for runtime and a new project with the scene Editor
 2. Refactor Camera class
+* Replace all ´glm::perspective´ in code, and use getPerspective method, and test it!
+* Use far and near values in the camera
 3. Implement ECS system with YamL support for loading scenes, based on: https://github.com/perefm/EnTT_test
 4. New ´renderScene´ section with different rendering pipelines, and all fancy stuff
 
