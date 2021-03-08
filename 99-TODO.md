@@ -1,3 +1,9 @@
+### Top priorities
+1. Abstract all engine into "Demo" class, create a new project for runtime and a new project with the scene Editor
+2. Refactor Camera class
+3. Implement ECS system with YamL support for loading scenes, based on: https://github.com/perefm/EnTT_test
+4. New ´renderScene´ section with different rendering pipelines, and all fancy stuff
+
 ### Kernel
 * Major refactor: Remove all Graphics and Sound singletons, and leave them just as classes from DEMO object
 * Create the model instance object based in: https://www.tomdalling.com/blog/modern-opengl/05-model-assets-and-instances/
