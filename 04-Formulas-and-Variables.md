@@ -41,7 +41,7 @@ Camera data:
 * `cam_up[X/Y/Z]` Up vector of the camera (X/Y/Z)
 * `cam_yaw` Yaw of the camera
 * `cam_pitch` Pitch of the camera
-* `cam_zoom` Zoom value of the camera
+* `cam_fov` Fov value of the camera
 
 Lights data:
 
