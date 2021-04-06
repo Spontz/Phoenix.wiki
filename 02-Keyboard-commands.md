@@ -31,4 +31,5 @@ Depending on engine status (debug/!debug), the keyboard commands are different:
 * Roll camera right: `E`
 * Increase Camera Speed: `PAGE UP`
 * Decrease Camera Speed: `PAGE DOWN`
+* Change FOV: Mouse `scroll wheel`
 * Reset camera position: `R`
