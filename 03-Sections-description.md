@@ -1,21 +1,43 @@
-# Camera
-Modify the camera position. A section example cound be:
+# CameraFPS
+Sets the camera position (type: FPS). This camera is like an FPS game: The camera target is calculated just with the Euler angles, a section example could be:
 ```
-; FreeCamera: 0=Using spline file, 1=Free Camera (only works in debug mode)
-fFreeCamera 0
+; CameraMode
+; 0=Free Camera: only works in debug mode -> Use "Space" to capture camera file
+; 1=Only spline: Reads only spline file, formulas are ignored
+; 2=Only formulas: Reads only formulas, spline file is ignored
+; 3=Spline+Formulas: Combine spline and formula: For example, you can define a spline, and modify the path via formulas (for example, to sync with the beat)
+fCameraMode 0
 
 ; Spline file that defines the camera movement
-cCameraFile /pool/cameras/camera.cam
+cCameraFile /pool/cameras/camera_fps.cam
 
-; Camera offset modifiers (optional)
-sValues PosX:=0;	PosY:=0;		PosZ:=0;
-sValues Yaw:=0;		Pitch:=0;		Fov:=0;
+; Camera formulas
+; Values named "cPosX/cPosY/etc..." are values read from the spline file
+sValues PosX:=cPosX;	PosY:=cPosY;	PosZ:=cPosZ;
+sValues UpX:=cUpX;	UpY:=cUpY;	UpZ:=cUpZ;
+sValues Yaw:=cYaw;	Pitch:=cPitch;	Roll:=cRoll;	Fov:=cFov+15*sin(beat0);
+sValues Near:=cNear;	Far:=cFar;
 ```
-* `fFreeCamera`: allows to set the camera free, or linked to a spline file
-* `cCameraFile`: allows to define the spline file that the camera should follow (these files can be created by pressing `space` on the engine)
-* Camera offset modifiers are optional formulas that allow to modify the camera parameters, for example, if we want to modify the X position of the camera based on the music beat, we can type: 
+* `fCameraMode`: allows to change the camera behaviour: using a free mode, using the spline file, using only formulas, or both
+* `cCameraFile`: allows to define the spline file that the camera should follow (these files can be created in debug mode, by pressing `space` on the engine)
+* Camera formulas allow to modify the camera parameters. You can set values manually, or you can modify the current camera path specified by the spline file by uing the variables "cPosX/cPosY/cPosZ/etc...". Some examples:
+
+Example of absolute values:
 ```
-sValues PosX:=10*beat0; PosY:=0; PosZ:=0;
+; Camera formulas
+; Values named "cPosX/cPosY/etc..." are values read from the spline file
+sValues PosX:=2*sin(t);	PosY:=0;	PosZ:=15;
+sValues UpX:=0;		UpY:=1;		UpZ:=0;
+sValues Yaw:=-90;	Pitch:=0;	Roll:=0;	Fov:=45;
+sValues Near:=0.1;	Far:=1000;
+```
+Example when only modifying the current path given by a spline (in this example we are modifying the `Fov` based on the `beat0`:
+```
+; Camera formulas
+sValues PosX:=cPosX;	PosY:=cPosY;		PosZ:=cPosZ;
+sValues UpX:=cUpX;	UpY:=cUpY;		UpZ:=cUpZ;
+sValues Yaw:=cYaw;	Pitch:=cPitch;		Roll:=cRoll;	Fov:=cFov+15*sin(beat0);
+sValues Near:=cNear;	Far:=cFar;
 ```
 
 # DrawImage
