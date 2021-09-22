@@ -1,5 +1,5 @@
 ### Top priorities
-1. Refactor Camera class
+1. fix particles: fix drawEmitterScene section (draw properly the particles) and drawParticlesXXXX sections (to be able to emit particles)
 2. Implement ECS system with YamL support for loading scenes, based on: https://github.com/perefm/EnTT_test
 3. New ´renderScene´ section with different rendering pipelines, and all fancy stuff
 
