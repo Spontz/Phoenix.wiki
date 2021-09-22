@@ -5,13 +5,16 @@ Depending on engine status (debug/!debug), the keyboard commands are different:
 * Exit Demo : ESC
 
 # Keyboard commands in debug mode
-## Display information:
+## Display information
+* `BACKSPACE` Show Error Log
 * `1` Show Information (FPS, demo status, time, texture memory used, and other information)
 * `2` Show FPS Histogram
 * `3` Show FBO's
 * `4` Change FBO attachments to see
 * `5` Show which sections that are being drawn, and some information related to them
 * `6` Show sound information (spectrum analyzer)
+* `7` Show grid config
+* `9` Show help
 * `0` Show engine and libraries versions
 * `ENTER` Print time on log file
 
