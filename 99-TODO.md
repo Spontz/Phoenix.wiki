@@ -18,7 +18,7 @@
 * drawScene: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
 
 ***
-Done:
+# Done so far:
 ### GL Driver
 * Review Viewport functionality: Not needed to add support to multiple viewports... use FBO's!
 ### Kernel
