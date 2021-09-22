@@ -13,6 +13,7 @@
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
 * Implement Scene section, with a proper rendering pipeline based on ECS system (using EnTT)
 ### Sections
+* drawEmitterScene: implement the random texture generation into the TextureManager
 * drawParticlesScene: Allow to emit particles from each vertex scene
 * drawScene: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
 
