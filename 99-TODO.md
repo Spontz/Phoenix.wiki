@@ -1,8 +1,7 @@
 ### Top priorities
-1. Abstract all engine into "Demo" class, create a new project for runtime and a new project with the scene Editor
-2. Refactor Camera class
-3. Implement ECS system with YamL support for loading scenes, based on: https://github.com/perefm/EnTT_test
-4. New ´renderScene´ section with different rendering pipelines, and all fancy stuff
+1. Refactor Camera class
+2. Implement ECS system with YamL support for loading scenes, based on: https://github.com/perefm/EnTT_test
+3. New ´renderScene´ section with different rendering pipelines, and all fancy stuff
 
 ### Kernel
 * Major refactor: Remove all Graphics and Sound singletons, and leave them just as classes from DEMO object
@@ -15,7 +14,9 @@
 * New section for drawing splines: for a given spline file, it will draw the spline with multiple values: if we want to draw it complete, or just a %, the image to assign to each step, etc...
 * Implement Scene section, with a proper rendering pipeline based on ECS system (using EnTT)
 ### Sections
+* drawParticlesScene: Allow to emit particles from each vertex scene
 * drawScene: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
+
 ***
 Done:
 ### GL Driver
@@ -48,6 +49,7 @@ Not needed: create variables for projection (variable = projPerspective), view (
 * BASS: Implement spectrum analyzer (beat detection): Not implemented, not really required
 * Check if BASSDRV->update(); is really needed? --> Is not needed at all
 ### Features
+* Abstract all engine into "Demo" class, create a new project for runtime and a new project with the scene Editor
 * Implement networking
 * Implement FBO debugging: Now pressing "F" shows the FBO contents
 * Implement Splines support
