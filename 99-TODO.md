@@ -4,7 +4,6 @@
 3. New ´renderScene´ section with different rendering pipelines, and all fancy stuff
 
 ### Kernel
-* Major refactor: Remove all Graphics and Sound singletons, and leave them just as classes from DEMO object
 * Create the model instance object based in: https://www.tomdalling.com/blog/modern-opengl/05-model-assets-and-instances/
 * Adapt the current "Model Instance" class to draw based on opengl model instancing to model, remove matrices from Model and Mesh classes
 * mathDriver: Allow to use constants in Shader math driver
