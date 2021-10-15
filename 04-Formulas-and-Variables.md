@@ -100,14 +100,17 @@ In this case we are sending to the shader a texture named `texture_1` with the c
 
 #### Defining texture properties (sampler2D)
 For textures we can define specific properties to play around. The properties are optional and are defined at the end, separated by spaces:
+
 `uniform sampler2D texture_1 /pool/textures/my_texture.jpg PROPERTY_A PROPERTY_B`
-for exmaple
+
+for examaple:
+
 `uniform sampler2D texture_1 /pool/textures/my_texture.jpg FLIP:TRUE FILTER:NONE`
 
 This means that the texture will be loaded flipped (upside-down) and without using the OpenGL linear filter
 
 The possible Texture properties are:
-`FLIP:TRUE` --> Image is loaded upside down (default)
-`FLIP:FALSE` --> Image is loaded as it is
-`FILTER:LINEAR` --> Use the OpenGL Linear filter (default)
-`FILTER:NONE` --> Do not use any image filter
+* `FLIP:TRUE` --> Image is loaded upside down (default)
+* `FLIP:FALSE` --> Image is loaded as it is
+* `FILTER:LINEAR` --> Use the OpenGL Linear filter (default)
+* `FILTER:NONE` --> Do not use any image filter
