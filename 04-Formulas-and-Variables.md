@@ -110,7 +110,7 @@ for examaple:
 This means that the texture will be loaded flipped (upside-down) and without using the OpenGL linear filter
 
 The possible Texture properties are:
-* `FLIP:TRUE` --> Image is loaded upside down (default)
-* `FLIP:FALSE` --> Image is loaded as it is
-* `FILTER:LINEAR` --> Use the OpenGL Linear filter (default)
-* `FILTER:NONE` --> Do not use any image filter
+* `FLIP:TRUE` Image is loaded upside down (default)
+* `FLIP:FALSE` Image is loaded as it is
+* `FILTER:LINEAR` Use the OpenGL Linear filter (default)
+* `FILTER:NONE` Do not use any image filter
