@@ -1,4 +1,5 @@
 * Controlar eventos de teclas
+* borrar la dependencia con /drivers/Events.h (los keyCodes)
 * Arreglar el procesado del demo.RUN
 * Añadir el Layer de ImGUI
 * Verificar si Window::SetWindowSize Genera un callback y por tanto se generan los eventos como debería
