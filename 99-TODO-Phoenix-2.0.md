@@ -6,3 +6,4 @@
 * Borrar GLDRV: redireccionar todos los GLDRV->
 * Limpiar Memory Leaks
 * testear si funciona por linea de comandos
+* Borrar DEMO: redireccionar todos los DEMO-> y usar el métido usazo en Hazel para crear la app
