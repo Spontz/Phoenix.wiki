@@ -13,9 +13,10 @@ Depending on engine status (debug/!debug), the keyboard commands are different:
 * `4` Change FBO attachments to see
 * `5` Show which sections that are being drawn, and some information related to them
 * `6` Show sound information (spectrum analyzer)
-* `7` Show grid config
+* `7` Show config
 * `9` Show help
 * `0` Show engine and libraries versions
+* `F5` Show Debug screen for networking analysis and simulation
 * `ENTER` Print time on log file
 
 ## Playback control
