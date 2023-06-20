@@ -14,7 +14,6 @@
 * Implement Scene section, with a proper rendering pipeline based on ECS system (using EnTT)
 ### Sections
 * drawEmitterScene: implement the random texture generation into the TextureManager
-* drawParticlesScene: Allow to emit particles from each vertex scene
 * drawScene: modify `lightSpaceMatrix` so it can send the matrix of several lights (not only light0, which is hardcoded, oh god!)
 
 ***
@@ -43,6 +42,7 @@ Not needed: create variables for projection (variable = projPerspective), view (
 * objectShader --> delete
 * objectAnimShader --> delete
 * particleScene: Use the texture for particles in "pool" folder, and remove from "resources"
+* drawParticlesScene: Allow to emit particles from each vertex scene
 * ParticleSystem: To implement a new section that just draw emitters, but does not emit anything. The idea is that for this section the emitters position are refreshed on every frame
 ### Sound
 * BASS: implement sound_channels(): Not implemented, not really required
