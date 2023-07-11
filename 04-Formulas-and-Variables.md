@@ -112,8 +112,8 @@ And then access the different attachments by using the different elements of the
 `vec4 tmp = texture(screenTexture[1], TexCoords.xy);`
 
 
-#### Defining texture properties
-For textures we can define specific properties to play around. The properties are optional and are defined at the end, separated by spaces:
+#### Defining texture properties (only for images)
+For physical textures (images, not fbo's) we can define specific properties to play around. The properties are optional and are defined at the end, separated by spaces:
 
 `uniform sampler2D texture_1 /pool/textures/my_texture.jpg PROPERTY_A PROPERTY_B`
 
