@@ -98,6 +98,14 @@ In this case we will send 2 textures.
 
 In this case we are sending to the shader a texture named `texture_1` with the content of the `fbo` number 2
 
+#### Using fbo's with multiple attachments (sampler2D)
+If we are using an `fbo` with more than one attachment, we don't need to do anything in the script, just doing a normal uniform call, the engine will analyze the fbo and will send to the shader all the attachments.
+`uniform sampler2D screenTexture fbo0`
+Let's imagine that for this example, the `fbo0` is composed with 3 attachments, all this 3 attachments will be sent to the shader. In order to access the 3 attachemnts in the shader, we must define the variable `screenTexture` in our shader with 3 slots:
+`uniform sampler2D screenTexture[3];`
+And then access the different attachments by using the different elements of the array, for example, here we are accessing the second attahcment:
+`vec4 tmp = texture(screenTexture[1], TexCoords.xy);`
+
 #### Defining texture properties (sampler2D)
 For textures we can define specific properties to play around. The properties are optional and are defined at the end, separated by spaces:
 
