@@ -123,7 +123,7 @@ for examaple:
 
 This means that the texture will be loaded flipped (upside-down) and without using the OpenGL linear filter
 
-The possible Texture properties are:
+The possible Texture property values are:
 * `FLIP:TRUE` Image is loaded upside down (default)
 * `FLIP:FALSE` Image is loaded as it is
 * `FILTER:LINEAR` Use the OpenGL Linear filter (default)
@@ -147,6 +147,6 @@ for examaple:
 
 This means that the skybox will be loaded flipped (upside-down).
 
-The possible Texture properties are:
+The possible Cubemap property values are:
 * `FLIP:TRUE` Images are loaded upside down (default)
 * `FLIP:FALSE` Images are loaded as it is
