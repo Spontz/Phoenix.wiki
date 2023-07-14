@@ -128,3 +128,25 @@ The possible Texture properties are:
 * `FLIP:FALSE` Image is loaded as it is
 * `FILTER:LINEAR` Use the OpenGL Linear filter (default)
 * `FILTER:NONE` Do not use any image filter
+
+## Using cubemaps variables (samplerCube)
+In case we want to use a samplerCube variable (cubemap), the format should be: uniform samplercube <variable_name> <cubemap_path>, for example:
+
+`uniform samplerCube skybox /pool/cubemaps/skybox`
+
+Please note that the `skybox` name is a folder, and inside this folder we should have 6 files, with the following name and format: "right.jpg","left.jpg","top.jpg","bottom.jpg","front.jpg","back.jpg". This names cannot be changed, otherwise the engine will throw an error.
+
+#### Defining cubemap properties
+We can define specific properties to play around. The properties are optional and are defined at the end, separated by spaces:
+
+`uniform samplerCube skybox /pool/cubemaps/skybox PROPERTY_A`
+
+for examaple:
+
+`uniform samplerCube skybox /pool/cubemaps/skybox FLIP:TRUE`
+
+This means that the skybox will be loaded flipped (upside-down).
+
+The possible Texture properties are:
+* `FLIP:TRUE` Images are loaded upside down (default)
+* `FLIP:FALSE` Images are loaded as it is
