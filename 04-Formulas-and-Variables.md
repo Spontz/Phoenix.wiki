@@ -112,7 +112,7 @@ And then access the different attachments by using the different elements of the
 `vec4 tmp = texture(screenTexture[1], TexCoords.xy);`
 
 #### Using fbo's with multiple attachments: Send only specific attachments
-In case you want to use only specific attachments of the fbo to the shader you can use the property `ATTACHMENTS::X`, being `x` the number of attachments to send. For example, if we want to send only the first fbo attachment, we should write in our script:
+In case you want to use only specific attachments of the fbo to the shader you can use the property `ATTACHMENTS::X`, being `x` the number of attachments to send. For example, if we want to send only the first 2 fbo attachments, we should write in our script:
 
 `uniform sampler2D screenTexture fbo0 ATTACHMENTS::2`
 
