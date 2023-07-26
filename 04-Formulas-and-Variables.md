@@ -111,13 +111,33 @@ And then access the different attachments by using the different elements of the
 
 `vec4 tmp = texture(screenTexture[1], TexCoords.xy);`
 
+#### Using fbo's with multiple attachments: Send only specific attachments
+In case you want to use only specific attachments of the fbo to the shader you can use the property `ATTACHMENTS::X`, being `x` the number of attachments to send. For example, if we want to send only the first fbo attachment, we should write in our script:
+
+`uniform sampler2D screenTexture fbo0 ATTACHMENTS::2`
+
+Then we can define the fbo in our shader like always:
+
+`uniform sampler2D screenTexture[2];`
+
+And in the shader you will have the 2 attachments in `screenTexture[0]` and `screenTexture[1]` variables.
+
+In case you want to use only the first attachments of the fbo to the shader you can use `ATTACHMENTS::1`, like this:
+
+`uniform sampler2D screenTexture fbo0 ATTACHMENTS::1`
+
+In this particular case, the variable will be sent to the shader without brackets (`[]`), meaning that the variable should be defined like
+
+`uniform sampler2D screenTexture;`
+
+And in the shader you will have the attachment in the variable `screenTexture`.
 
 #### Defining texture properties (only for images)
 For physical textures (images, not fbo's) we can define specific properties to play around. The properties are optional and are defined at the end, separated by spaces:
 
 `uniform sampler2D texture_1 /pool/textures/my_texture.jpg PROPERTY_A PROPERTY_B`
 
-for examaple:
+for example:
 
 `uniform sampler2D texture_1 /pool/textures/my_texture.jpg FLIP:TRUE FILTER:NONE`
 
