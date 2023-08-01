@@ -29,8 +29,10 @@ Depending on engine status (debug/!debug), the keyboard commands are different:
 * Capture camera position: `SPACE`
 * Move camera forward: `W`
 * Move camera backwards: `S`
-* Move camera left: `A`
-* Move camera right: `D`
+* Move camera left: `A` or `LEFT arrow`
+* Move camera right: `D` or `RIGHT arrow`
+* Move camera up: `UP arrow`
+* Move camera down: `DOWN arrow`
 * Roll camera left: `Q`
 * Roll camera right: `E`
 * Increase Camera Speed: `PAGE UP`
