@@ -6,23 +6,25 @@ Depending on engine status (debug/!debug), the keyboard commands are different:
 
 # Keyboard commands in debug mode
 ## Display information
-* `BACKSPACE` Show Error Log
 * `1` Show Information (FPS, demo status, time, texture memory used, and other information)
-* `2` Show FPS Histogram
-* `3` Show FBO's
-* `4` Change FBO attachments to see
+* `2` Show render time
+* `3` Show Framebuffer
+* `4` Show all Framebuffers
 * `5` Show which sections that are being drawn, and some information related to them
 * `6` Show sound information (spectrum analyzer)
 * `7` Show config
 * `9` Show help
 * `0` Show engine and libraries versions
 * `F5` Show Debug screen for networking analysis and simulation
+* `BACKSPACE` Show Error Log
 * `ENTER` Print time on log file
 
 ## Playback control
 * `F1` PLAY / PAUSE
 * `F2` REWIND
+* `Left Ctrl + F2` 1 timeframe REWIND (1/60sec)
 * `F3` FASTFORWARD
+* `Left Ctrl + F3` 1 timeframe FASTFORWARD (1/60sec)
 * `F4` RESTART
 
 ## Camera control
