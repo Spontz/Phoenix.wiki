@@ -106,10 +106,10 @@ The parameters that are sent automatically to the shader are:
 * `uniform mat4 lightSpaceMatrix`: Light0 Space Matrix. Useful for ShadowMapping shaders
 
 **Material data:**
-* `uniform vec3 Material.Ka`: Ambient color of our 3dModel
-* `uniform vec3 Material.Ks`: Specular color of our 3dModel
-* `uniform float Material.KsStrenght`: Specular strenght of our 3dModel
-* `uniform vec3 Material.Kd`: Diffuse color of our 3dModel
+* `uniform vec3 Mat_Ka`: Ambient color of our 3dModel
+* `uniform vec3 Mat_Ks`: Specular color of our 3dModel
+* `uniform float Mat_KsStrenght`: Specular strenght of our 3dModel
+* `uniform vec3 Mat_Kd`: Diffuse color of our 3dModel
 * `uniform sampler2D texture_diffuseX`: Diffuse texture (X is a number that goes from 1 to N)
 * `uniform sampler2D texture_specularX`: Specular texture (X is a number that goes from 1 to N)
 * `uniform sampler2D texture_ambientX`: Ambient texture (X is a number that goes from 1 to N)
