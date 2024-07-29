@@ -10,9 +10,10 @@ Depending on engine status (debug/!debug), the keyboard commands are different:
 * `2` Show render time
 * `3` Show Framebuffer
 * `4` Show all Framebuffers
-* `5` Show which sections that are being drawn, and some information related to them
-* `6` Show sound information (spectrum analyzer)
-* `7` Show config
+* `5` Show the render sections being drawn
+* `6` Show the sound sections being processed
+* `7` Show sound information (spectrum analyzer)
+* `8` Show config
 * `9` Show help
 * `0` Show engine and libraries versions
 * `F5` Show Debug screen for networking analysis and simulation
