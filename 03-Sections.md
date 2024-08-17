@@ -15,7 +15,7 @@ cCameraFile /pool/cameras/camera_fps.cam
 ; Values named "cPosX/cPosY/etc..." are values read from the spline file
 sValues PosX:=cPosX;	PosY:=cPosY;	PosZ:=cPosZ;
 sValues UpX:=cUpX;	UpY:=cUpY;	UpZ:=cUpZ;
-sValues Yaw:=cYaw;	Pitch:=cPitch;	Roll:=cRoll;	Fov:=cFov+15*sin(beat0);
+sValues Yaw:=cYaw;	Pitch:=cPitch;	Roll:=cRoll;	Fov:=cFov+15*sin(beat);
 sValues Near:=cNear;	Far:=cFar;
 ```
 * `fCameraMode`: allows to change the camera behaviour: using a free mode, using the spline file, using only formulas, or both
@@ -31,12 +31,12 @@ sValues UpX:=0;		UpY:=1;		UpZ:=0;
 sValues Yaw:=-90;	Pitch:=0;	Roll:=0;	Fov:=45;
 sValues Near:=0.1;	Far:=1000;
 ```
-Example when only modifying the current path given by a spline (in this example we are modifying the `Fov` based on the `beat0`):
+Example when only modifying the current path given by a spline (in this example we are modifying the `Fov` based on the `beat`):
 ```
 ; Camera formulas
 sValues PosX:=cPosX;	PosY:=cPosY;		PosZ:=cPosZ;
 sValues UpX:=cUpX;	UpY:=cUpY;		UpZ:=cUpZ;
-sValues Yaw:=cYaw;	Pitch:=cPitch;		Roll:=cRoll;	Fov:=cFov+15*sin(beat0);
+sValues Yaw:=cYaw;	Pitch:=cPitch;		Roll:=cRoll;	Fov:=cFov+15*sin(beat);
 sValues Near:=cNear;	Far:=cFar;
 ```
 # CameraTarget
@@ -57,7 +57,7 @@ cCameraFile /pool/cameras/camera_target.cam
 ; Values named "cPosX/cPosY/etc..." are values read from the spline file
 sValues PosX:=cPosX;		PosY:=cPosY;		PosZ:=cPosZ;
 sValues TargetX:=cTargetX;	TargetY:=cTargetY;	TargetZ:=cTargetZ;
-sValues Yaw:=cYaw;		Pitch:=cPitch;		Roll:=cRoll;	Fov:=cFov+15*sin(beat0);
+sValues Yaw:=cYaw;		Pitch:=cPitch;		Roll:=cRoll;	Fov:=cFov+15*sin(beat);
 sValues Near:=cNear;		Far:=cFar;
 ```
 * `fCameraMode`: allows to change the camera behaviour: using a free mode, using the spline file, using only formulas, or both
@@ -73,12 +73,12 @@ sValues TargetX:=0;	TargetY:=0;	TargetZ:=0;
 sValues Yaw:=-90;	Pitch:=0;	Roll:=0;	Fov:=45;
 sValues Near:=0.1;	Far:=1000;
 ```
-Example when only modifying the current path given by a spline (in this example we are modifying the `Fov` based on the `beat0`):
+Example when only modifying the current path given by a spline (in this example we are modifying the `Fov` based on the `beat`):
 ```
 ; Camera formulas
 sValues PosX:=cPosX;		PosY:=cPosY;		PosZ:=cPosZ;
 sValues TargetX:=cTargetX;	TargetY:=cTargetY;	TargetZ:=cTargetZ;
-sValues Yaw:=cYaw;		Pitch:=cPitch;		Roll:=cRoll;	Fov:=cFov+15*sin(beat0);
+sValues Yaw:=cYaw;		Pitch:=cPitch;		Roll:=cRoll;	Fov:=cFov+15*sin(beat);
 sValues Near:=cNear;		Far:=cFar;
 ```
 
