@@ -125,9 +125,9 @@ Then we can define the fbo in our shader like always:
 
 And in the shader you will have the 2 attachments in `screenTexture[0]` and `screenTexture[1]` variables.
 
-In case you want to use only the first attachments of the fbo to the shader you can use `ATTACHMENTS::1`, like this:
+In case you want to use only the first attachments of the fbo to the shader you can use `ATTACHMENTS:1`, like this:
 
-`uniform sampler2D screenTexture fbo0 ATTACHMENTS::1`
+`uniform sampler2D screenTexture fbo0 ATTACHMENTS:1`
 
 In this particular case, the variable will be sent to the shader without brackets (`[]`), meaning that the variable should be defined like
 
