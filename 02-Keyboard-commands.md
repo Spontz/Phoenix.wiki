@@ -16,8 +16,14 @@ Depending on engine status (debug/!debug), the keyboard commands are different:
 * `8` Show config
 * `9` Show help
 * `0` Show engine and libraries versions
-* `F5` Show Debug screen for networking analysis and simulation
+
+## Debug windows
+* `F5` Simulate network messages
+* `F6` Show Engine memory
 * `BACKSPACE` Show Error Log
+
+## Others
+* `F8` Show top menu
 * `ENTER` Print time on log file
 
 ## Playback control
