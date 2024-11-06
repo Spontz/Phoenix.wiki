@@ -1,7 +1,7 @@
 Welcome to the Phoenix demoengine wiki!
 
 # Ok but... what is a demoengine?
-It is the engine that is being used by [Spontz](https://spontz.org)to create all our [demos](https://en.wikipedia.org/wiki/Demoscene).
+It is the engine that is being used by [Spontz](https://spontz.org) to create all our [demos](https://en.wikipedia.org/wiki/Demoscene).
 The engine is constantly evolving, so do not expect that an old demo will be able to be executed with the latest demoengine version. Normally every demo has their specific demoengine version. That's why when we release a demo, we release it all together (demoengine and assets, and even in some cases, the demoeditor too)
 
 # What... what... demoeditor?
