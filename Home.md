@@ -17,7 +17,7 @@ By using "sections" you will be able to play sound, draw an image, a 3D model, o
 3. Section script: Every section has their own script, some sections are very simple (like `sound` sections), but others are much more complex and require some knowledge, please refer to the [sections documentation](https://github.com/Spontz/Phoenix/wiki/03-Sections) for detailed explanation of each script.
 4. Log: A log, what else? :D
 
-![](https://github.com/Spontz/Phoenix/blob/master/img/engine.png)
+![](https://github.com/Spontz/Phoenix/blob/master/img/editor.png)
 
 
 # Editor and Engine philosophy
