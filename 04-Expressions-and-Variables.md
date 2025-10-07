@@ -16,7 +16,7 @@ uniform float scale v1:=1+0.25*beat;
 uniform vec3 color v1:=1.0;v2:=1+5.0*beat;v3:=1.0;
 ```
 
-## Considerations when writing expressions:
+## Considerations when writing expressions
 
 * Equal (=) is written like this: `:=`, for example: `uniform float scale v1:=10*beat;`
 * At the end of any formula, we should write a semicolon `;`, for example: `uniform float scale v1:=10*beat;`
