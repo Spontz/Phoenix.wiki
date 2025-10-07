@@ -1,23 +1,27 @@
-# Engine formulas and variables
-## Formulas
-The formulas that can be used in the engine, can be like this:
+# Engine expressions and variables
+## Expressions
+We added an expression evaluator in the engine, that can be used in the "expression blocks", for example:
 
-`string tx:=0;ty:=-1.75;tz:=0;`
+```
+[expression:run]
+tx:=0;ty:=-1.75;tz:=0;
+```
 
-Or, if using formulas in shaders, like this:
+Also, you can use the expression evaluator in the "shader blocks", for exmaple:
 
-`uniform float scale v1:=1+0.25*beat;`
+```
+[shader]
+path /pool/some/shader/path.glsl
+uniform float scale v1:=1+0.25*beat;
+uniform vec3 color v1:=1.0;v2:=1+5.0*beat;v3:=1.0;
+```
 
-`uniform vec3 color v1:=1.0;v2:=1+5.0*beat;v3:=1.0;`
-
-
-
-## Considerations when writing formulas:
+## Considerations when writing expressions:
 
 * Equal (=) is written like this: `:=`, for example: `uniform float scale v1:=10*beat;`
 * At the end of any formula, we should write a semicolon `;`, for example: `uniform float scale v1:=10*beat;`
-* If you want to write multiple formulas, split them also with semicolon, for example: `uniform vec3 rotation v1:=90*sin(t); v2:=0; v3:=180*cos(t);`
-* A complete description of the formulas you can make can be found here: https://archive.codeplex.com/?p=fastmathparser
+* If you want to write multiple formulas, split them also with semicolon `;`, for example: `uniform vec3 rotation v1:=90*sin(t); v2:=0; v3:=180*cos(t);`
+* A complete description of the formulas can be found here: https://archive.codeplex.com/?p=fastmathparser
 
 ## Variables
 
@@ -36,7 +40,7 @@ The other variables that are "built in", and can be used anytime are:
 Multipurpose variables:
 
 * `var[0 to 9]` Can be used as a multipurpose variable. Each variable stores a float value
-Multipurpose variables can be shared between sections. For example, you can set a value in "var1" and then read that value in another section. You can change the variable values by using the ["setVariable" section](https://github.com/Spontz/Phoenix/wiki/Sections-description#setvariable).
+Multipurpose variables can be shared between sections. For example, you can set a value in "var1" and then read that value in another section. You can change the variable values by using the ["setExpression" section](https://github.com/Spontz/Phoenix/wiki/03.06.-Formula-and-variable-sections#setexpression).
 
 Camera data:
 
