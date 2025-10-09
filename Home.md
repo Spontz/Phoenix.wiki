@@ -7,7 +7,7 @@ The engine is constantly evolving, so do not expect that an old demo will be abl
 # What... what... demoeditor?
 Of course! we deliver as well the infamous [Dungeon demoeditor](https://github.com/Spontz/Dungeon), that works with the demoengine as a perfect tandem!
 The demoeditor allows you to create sections, add assets like textures, sounds, etc... and edit your precious shaders!
-By using "sections" you will be able to play sound, draw an image, a 3D model, or apply special efx to your demo.
+By using "sections" you will be able to play sound, draw an image, a 3D model, or apply special effect to your demo.
 
 ![](https://github.com/Spontz/Phoenix/blob/master/img/demoeditor.png)
 
