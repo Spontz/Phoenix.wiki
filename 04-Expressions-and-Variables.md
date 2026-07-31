@@ -31,10 +31,10 @@ The other variables that are "built in", and can be used anytime are:
 * `t` Time of the section in seconds
 * `tend` Section time end
 * `tdemo` Time of the demo in seconds
-* `beat` Beat detection of the music (from 0.0 to 1.0)
-* `low_freq_sum` Sum of magnitudes of low frequencies detected (below 400Hz)
-* `mid_freq_sum` Sum of magnitudes of mid frequencies detected (from 400Hz to 2kHz)
-* `high_freq_sum` Sum of magnitudes of high frequencies detected (2kHz and up)
+* `beat` Beat detection of the music. Value goes from 0.0 to 1.0.
+* `low_freq_level` Low frequencies detected level (below 400Hz). Value goes from 0.0 to 1.0.
+* `mid_freq_level` Mid frequencies detected level (from 400Hz to 2kHz). Value goes from 0.0 to 1.0.
+* `high_freq_level` High frequencies detected level (2kHz and up). Value goes from 0.0 to 1.0.
 * `fps` FPS of the demo
 
 Multipurpose variables:
