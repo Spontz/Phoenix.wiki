@@ -53,7 +53,7 @@ Camera data:
 
 Camera data (for model):
 
-In case you are drawing a model and is modifying the camera, you can use this variable to read the camera values in realtime:
+In case you are drawing a scene and is modifying the camera (using drawScene* sections), you can use this variable to read the camera values in realtime:
 
 * `modelcam_pos[X/Y/Z]` Position of the model camera (X/Y/Z)
 * `modelcam_up[X/Y/Z]` Up vector of the model camera (X/Y/Z)
