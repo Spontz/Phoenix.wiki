@@ -51,17 +51,6 @@ Camera data:
 * `cam_roll` Roll value of the camera (degrees)
 * `cam_fov` Fov value of the camera (degrees)
 
-Camera data (for model):
-
-In case you are drawing a scene and is modifying the camera (using drawScene* sections), you can use this variable to read the camera values in realtime:
-
-* `modelcam_pos[X/Y/Z]` Position of the model camera (X/Y/Z)
-* `modelcam_up[X/Y/Z]` Up vector of the model camera (X/Y/Z)
-* `modelcam_yaw` Yaw of the model camera (degrees)
-* `modelcam_pitch` Pitch of the model camera (degrees)
-* `modelcam_roll` Roll value of the model camera (degrees)
-* `modelcam_fov` Fov value of the model camera (degrees)
-
 Lights data:
 
 N = Light number (from 0 to 3)
