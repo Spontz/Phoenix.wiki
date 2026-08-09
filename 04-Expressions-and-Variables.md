@@ -21,7 +21,7 @@ uniform vec3 color v1:=1.0;v2:=1+5.0*beat;v3:=1.0;
 * Equal (=) is written like this: `:=`, for example: `uniform float scale v1:=10*beat;`
 * At the end of any formula, we should write a semicolon `;`, for example: `uniform float scale v1:=10*beat;`
 * If you want to write multiple formulas, split them also with semicolon `;`, for example: `uniform vec3 rotation v1:=90*sin(t); v2:=0; v3:=180*cos(t);`
-* A complete description of the formulas can be found here: https://archive.codeplex.com/?p=fastmathparser
+* A complete description of the formulas can be found here: https://www.partow.net/programming/exprtk/
 
 ## Variables
 
